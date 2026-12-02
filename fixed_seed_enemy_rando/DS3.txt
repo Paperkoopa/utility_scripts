@@ -1,0 +1,2114 @@
+# Bosses
+# High Wall
+Bosses;Consumed King Oceiros;3000830
+Bosses;Dancer of the Boreal Valley;3000899
+Bosses;Vordt of the Boreal Valley;3000800
+# Lothric Castle
+Bosses;Dragonslayer Armour;3010800
+# Undead Settlement
+Bosses;Curse-rotted Greatwood;3100800
+# Archdragon Peak
+Bosses;Ancient Wyvern;3200800
+Bosses;King of the Storm;3200850
+Bosses;Nameless King;3200851
+# Farron Keep
+Bosses;Abyss Watchers;3300801
+Bosses;Crystal Sage;3300850
+# Grand Archives
+Bosses;Lothric, Younger Prince;3410830
+Bosses;Lorian, Elder Prince;3410832
+# Cathedral
+Bosses;Deacons of the Deep;3500800
+# Irithyll
+Bosses;Aldrich, Devourer of Gods;3700800
+Bosses;Pontiff Sulyvahn;3700850
+# Catacombs
+Bosses;High Lord Wolnir;3800800
+Bosses;Old Demon King;3800830
+# Irithyll Dungeon
+Bosses;Yhorm the Giant;3900800
+# Firelink Shrine
+Bosses;Iudex Gundyr;4000800
+Bosses;Champion Gundyr;4000830
+# Kiln
+Bosses;Lords of Cinder;4100800
+# Ariandel
+Bosses;Champion's Gravetender and Gravetender Greatwolf;4500860;DLC
+Bosses;Blackflame Friede;4500800;DLC
+Bosses;Sister Friede;4500801;DLC
+# Dreg Heap
+Bosses;Demon Prince;5000801;DLC
+# Ringed City
+Bosses;Darkeater Midir;5100850;DLC
+Bosses;Halflight, Spear of the Church;5100800;DLC
+# Filianore's Rest
+Bosses;Slave Knight Gael 1;5110801;DLC
+Bosses;Slave Knight Gael 2;5110800;DLC
+
+# Minibosses
+# High Wall
+Minibosses;Darkwraith;3000660
+Minibosses;Red-Eyed Lothric Knight;3000238
+# Lothric Castle
+Minibosses;Boreal Outrider Knight;3010610
+# Undead Settlement
+Minibosses;Boreal Outrider Knight;3100860
+Minibosses;Demon;3100831
+Minibosses;Large Hound Rat;3100570
+# Archdragon Peak
+Minibosses;Ancient Wyvern Mob;3200300
+# Farron Keep
+Minibosses;Elder Ghru;3300494
+Minibosses;Elder Ghru;3300495
+Minibosses;Greater Crab;3300200
+Minibosses;Greater Crab;3300510
+Minibosses;Ravenous Crystal Lizard;3300384
+Minibosses;Stray Demon;3300560
+# Grand Archives
+Minibosses;Boreal Outrider Knight;3410210
+Minibosses;Crystal Sage in Archives;3410200
+# Cathedral
+Minibosses;Deep Accursed;3500292
+Minibosses;Giant Slave;3500300
+Minibosses;Giant Slave;3500301
+Minibosses;Ravenous Crystal Lizard;3500370
+# Irithyll
+Minibosses;Deep Accursed;3700355
+Minibosses;Sulyvahn's Beast;3700240
+Minibosses;Sulyvahn's Beast;3700241
+Minibosses;Sulyvahn's Beast;3700242
+# Catacombs
+Minibosses;Carthus Sandworm;3800499
+Minibosses;Demon;3800500
+# Irithyll Dungeon
+Minibosses;Giant Slave;3900380
+# Firelink Shrine
+Minibosses;Ravenous Crystal Lizard;4000380
+Minibosses;Ravenous Crystal Lizard;4000381
+Minibosses;Ravenous Crystal Lizard;4000382
+# Ariandel
+Minibosses;Greatwolf;4500201;DLC
+Minibosses;Greatwolf;4500202;DLC
+# Ringed City
+Minibosses;Bridge Darkeater Midir;5100201;DLC
+Minibosses;Dragonslayer Armour;5100285;DLC
+
+# Basic
+# High Wall
+Basic;Cathedral Knight;2888024
+Basic;Cathedral Knight;3000350
+Basic;Cathedral Knight;3000351
+Basic;Cathedral Knight;3000352
+Basic;Crystal Lizard;3000630
+Basic;High Wall Lothric Knight;2888026
+Basic;High Wall Lothric Knight;3000230
+Basic;High Wall Lothric Knight;3000232
+Basic;High Wall Lothric Knight;3000233
+Basic;High Wall Lothric Knight;3000237
+Basic;Hollow Soldier;2888002
+Basic;Hollow Soldier;2888003
+Basic;Hollow Soldier;2888004
+Basic;Hollow Soldier;2888005
+Basic;Hollow Soldier;2888006
+Basic;Hollow Soldier;2888007
+Basic;Hollow Soldier;2888008
+Basic;Hollow Soldier;2888009
+Basic;Hollow Soldier;2888010
+Basic;Hollow Soldier;2888011
+Basic;Hollow Soldier;2888012
+Basic;Hollow Soldier;3000254
+Basic;Hollow Soldier;3000404
+Basic;Hollow Soldier;3000407
+Basic;Hollow Soldier;3000408
+Basic;Hollow Soldier;3000409
+Basic;Hollow Soldier;3000410
+Basic;Hollow Soldier;3000411
+Basic;Hollow Soldier;3000412
+Basic;Hollow Soldier;3000418
+Basic;Hollow Soldier;3000419
+Basic;Hollow Soldier;3000420
+Basic;Hollow Soldier;3000421
+Basic;Hollow Soldier;3000423
+Basic;Hollow Soldier;3000424
+Basic;Hollow Soldier;3000425
+Basic;Hollow Soldier;3000426
+Basic;Hollow Soldier;3000427
+Basic;Hollow Soldier;3000428
+Basic;Hollow Soldier;3000431
+Basic;Hollow Soldier;3000432
+Basic;Hollow Soldier;3000433
+Basic;Hollow Soldier;3000434
+Basic;Hollow Soldier;3000435
+Basic;Hollow Soldier;3000440
+Basic;Hollow Soldier;3000441
+Basic;Hollow Soldier;3000442
+Basic;Hollow Soldier;3000443
+Basic;Hollow Soldier;3000444
+Basic;Hollow Soldier;3000450
+Basic;Hollow Soldier;3000451
+Basic;Hollow Soldier;3000452
+Basic;Hollow Soldier;3000454
+Basic;Hollow Soldier;3000456
+Basic;Hollow Soldier;3000457
+Basic;Hollow Soldier;3000463
+Basic;Hollow Soldier;3000464
+Basic;Hollow Soldier;3000471
+Basic;Hollow Soldier;3000473
+Basic;Hollow Soldier;3000477
+Basic;Hollow Soldier;3000478
+Basic;Hollow Soldier;3000482
+Basic;Hollow Soldier;3000484
+Basic;Hollow Soldier;3000486
+Basic;Hollow Soldier;3000487
+Basic;Hollow Soldier;3000488
+Basic;Hollow Soldier;3000490
+Basic;Hollow Soldier;3000492
+Basic;Hollow Soldier;3000494
+Basic;Hollow Soldier;3000495
+Basic;Hollow Soldier;3000496
+Basic;Hollow Soldier;3000500
+Basic;Hollow Soldier;3000502
+Basic;Hollow Soldier;3000504
+Basic;Hollow Soldier;3000505
+Basic;Hollow Soldier;3000507
+Basic;Hollow Soldier;3000509
+Basic;Hollow Soldier;3000511
+Basic;Hollow Soldier;3000520
+Basic;Hollow Soldier;3000522
+Basic;Hollow Soldier;3000523
+Basic;Hollow Soldier;3000525
+Basic;Hollow Soldier;3000526
+Basic;Hollow Soldier;3000533
+Basic;Hollow Soldier;3000537
+Basic;Hollow Soldier;3000538
+Basic;Hollow Soldier;3000539
+Basic;Hollow Soldier;3000540
+Basic;Hollow Soldier;3000545
+Basic;Hollow Soldier;3000551
+Basic;Hollow Soldier;3000560
+Basic;Hollow Soldier;3000561
+Basic;Hollow Soldier;3000568
+Basic;Hollow Soldier;3000570
+Basic;Hollow Soldier;3000572
+Basic;Hollow Soldier;3000580
+Basic;Hollow Soldier;3000592
+Basic;Hollow Soldier;3000596
+Basic;Hollow Soldier;3000600
+Basic;Hollow Soldier;3000601
+Basic;Hollow Soldier;3000604
+Basic;Hollow Soldier;3000605
+Basic;Hollow Soldier;3000607
+Basic;Large Hollow Soldier;2888013
+Basic;Large Hollow Soldier;2888014
+Basic;Large Hollow Soldier;2888015
+Basic;Large Hollow Soldier;3000251
+Basic;Large Hollow Soldier;3000252
+Basic;Large Hollow Soldier;3000253
+Basic;Large Hollow Soldier;3000255
+Basic;Large Starved Hound;2888029
+Basic;Large Starved Hound;3000245
+Basic;Lothric Priest;2888028
+Basic;Lothric Priest;3000280
+Basic;Lothric Priest;3000281
+Basic;Mimic Chest;3000620
+Basic;Pus of Man;2888001
+Basic;Pus of Man;3000611
+Basic;Pus of Man;3000613
+Basic;Pus of Man;3000615
+Basic;Pus of Man;3000616
+Basic;Rotten Slug;2888016
+Basic;Rotten Slug;2888017
+Basic;Rotten Slug;2888018
+Basic;Rotten Slug;2888019
+Basic;Rotten Slug;2888020
+Basic;Rotten Slug;2888021
+Basic;Rotten Slug;2888022
+Basic;Rotten Slug;2888023
+Basic;Serpent-Man;3000651
+Basic;Starved Hound;3000240
+Basic;Starved Hound;3000242
+Basic;Thrall;2888025
+Basic;Thrall;3000360
+Basic;Thrall;3000361
+Basic;Winged Knight;2888027
+# Lothric Castle
+Basic;Crystal Lizard;3010310
+Basic;Crystal Lizard;3010311
+Basic;Hollow Soldier;2888030
+Basic;Hollow Soldier;3010501
+Basic;Hollow Soldier;3010502
+Basic;Hollow Soldier;3010538
+Basic;Hollow Soldier;3010551
+Basic;Hollow Soldier;3010555
+Basic;Hollow Soldier;3010556
+Basic;Hollow Soldier;3010557
+Basic;Hollow Soldier;3010558
+Basic;Hollow Soldier;3010560
+Basic;Hollow Soldier;3010561
+Basic;Hollow Soldier;3010562
+Basic;Hollow Soldier;3010563
+Basic;Hollow Soldier;3010564
+Basic;Hollow Soldier;3010565
+Basic;Hollow Soldier;3010566
+Basic;Lothric Castle Hollow Soldier;2888031
+Basic;Lothric Castle Hollow Soldier;2888032
+Basic;Lothric Castle Hollow Soldier;2888033
+Basic;Lothric Castle Hollow Soldier;2888034
+Basic;Lothric Castle Hollow Soldier;2888035
+Basic;Lothric Castle Hollow Soldier;2888036
+Basic;Lothric Castle Hollow Soldier;2888037
+Basic;Lothric Castle Hollow Soldier;2888038
+Basic;Lothric Castle Hollow Soldier;2888039
+Basic;Lothric Castle Hollow Soldier;2888040
+Basic;Lothric Castle Hollow Soldier;3010503
+Basic;Lothric Castle Hollow Soldier;3010504
+Basic;Lothric Castle Hollow Soldier;3010505
+Basic;Lothric Castle Hollow Soldier;3010507
+Basic;Lothric Castle Hollow Soldier;3010510
+Basic;Lothric Castle Hollow Soldier;3010511
+Basic;Lothric Castle Hollow Soldier;3010512
+Basic;Lothric Castle Hollow Soldier;3010520
+Basic;Lothric Castle Hollow Soldier;3010521
+Basic;Lothric Castle Hollow Soldier;3010567
+Basic;Lothric Castle Hollow Soldier;3010569
+Basic;Lothric Castle Hollow Soldier;3010570
+Basic;Lothric Castle Hollow Soldier;3010571
+Basic;Lothric Castle Hollow Soldier;3010572
+Basic;Lothric Castle Large Hollow Soldier;2888041
+Basic;Lothric Castle Large Hollow Soldier;2888042
+Basic;Lothric Castle Large Hollow Soldier;3010430
+Basic;Lothric Castle Large Hollow Soldier;3010431
+Basic;Lothric Castle Large Hollow Soldier;3010432
+Basic;Lothric Castle Lothric Knight;2888043
+Basic;Lothric Castle Lothric Knight;2888044
+Basic;Lothric Castle Lothric Knight;2888045
+Basic;Lothric Castle Lothric Knight;3010414
+Basic;Lothric Castle Lothric Knight;3010415
+Basic;Lothric Castle Lothric Knight;3010417
+Basic;Lothric Castle Lothric Knight;3010418
+Basic;Lothric Castle Lothric Knight;3010419
+Basic;Lothric Castle Lothric Knight;3010420
+Basic;Lothric Priest;2888046
+Basic;Lothric Priest;2888047
+Basic;Lothric Priest;2888048
+Basic;Lothric Priest;2888049
+Basic;Lothric Priest;3010460
+Basic;Mimic Chest;3010300
+Basic;Mimic Chest;3010301
+Basic;Pus of Man;3010602
+Basic;Pus of Man;3010604
+Basic;Pus of Man;3010835
+Basic;Pus of Man;3010836
+Basic;Winged Knight;3010450
+Basic;Winged Knight;3010451
+# Undead Settlement
+Basic;Cage Spider;3100300
+Basic;Cage Spider;3100301
+Basic;Cage Spider;3100302
+Basic;Cage Spider;3100305
+Basic;Cage Spider;3100306
+Basic;Cage Spider;3100307
+Basic;Cage Spider;3100308
+Basic;Cage Spider;3100330
+Basic;Cage Spider;3100331
+Basic;Cage Spider;3100332
+Basic;Cage Spider;3100333
+Basic;Cathedral Evangelist;2888055
+Basic;Cathedral Evangelist;3100603
+Basic;Cathedral Evangelist;3100604
+Basic;Cathedral Evangelist;3100605
+Basic;Cathedral Evangelist;3100606
+Basic;Crystal Lizard;3100610
+Basic;Crystal Lizard;3100611
+Basic;Hollow Manservant;3100350
+Basic;Hollow Manservant;3100351
+Basic;Hollow Manservant;3100353
+Basic;Hollow Manservant;3100356
+Basic;Hollow Manservant;3100357
+Basic;Hollow Manservant;3100359
+Basic;Hollow Soldier;3100451
+Basic;Hollow Soldier;3100453
+Basic;Hollow Soldier;3100454
+Basic;Hollow Soldier;3100455
+Basic;Hollow Soldier;3100456
+Basic;Hollow Soldier;3100457
+Basic;Hollow Soldier;3100458
+Basic;Hollow Soldier;3100460
+Basic;Hollow Soldier;3100461
+Basic;Hollow Soldier;3100462
+Basic;Hollow Soldier;3100463
+Basic;Hollow Soldier;3100464
+Basic;Hollow Soldier;3100465
+Basic;Hollow Soldier;3100466
+Basic;Hollow Soldier;3100468
+Basic;Hound Rat;2888073
+Basic;Hound Rat;2888074
+Basic;Hound Rat;2888075
+Basic;Hound Rat;3100550
+Basic;Hound Rat;3100551
+Basic;Hound Rat;3100552
+Basic;Hound Rat;3100556
+Basic;Hound Rat;3100557
+Basic;Hound Rat;3100559
+Basic;Hound Rat;3100560
+Basic;Hound Rat;3100561
+Basic;Hound Rat;3100562
+Basic;Large Starved Hound;2888070
+Basic;Peasant Hollow;2888056
+Basic;Peasant Hollow;2888057
+Basic;Peasant Hollow;2888058
+Basic;Peasant Hollow;2888059
+Basic;Peasant Hollow;2888060
+Basic;Peasant Hollow;2888061
+Basic;Peasant Hollow;2888062
+Basic;Peasant Hollow;2888063
+Basic;Peasant Hollow;2888064
+Basic;Peasant Hollow;2888065
+Basic;Peasant Hollow;2888066
+Basic;Peasant Hollow;2888067
+Basic;Peasant Hollow;2888068
+Basic;Peasant Hollow;2888069
+Basic;Peasant Hollow;3100200
+Basic;Peasant Hollow;3100201
+Basic;Peasant Hollow;3100205
+Basic;Peasant Hollow;3100206
+Basic;Peasant Hollow;3100207
+Basic;Peasant Hollow;3100209
+Basic;Peasant Hollow;3100210
+Basic;Peasant Hollow;3100211
+Basic;Peasant Hollow;3100212
+Basic;Peasant Hollow;3100213
+Basic;Peasant Hollow;3100214
+Basic;Peasant Hollow;3100216
+Basic;Peasant Hollow;3100225
+Basic;Peasant Hollow;3100226
+Basic;Peasant Hollow;3100227
+Basic;Peasant Hollow;3100228
+Basic;Peasant Hollow;3100231
+Basic;Peasant Hollow;3100232
+Basic;Peasant Hollow;3100236
+Basic;Peasant Hollow;3100240
+Basic;Peasant Hollow;3100241
+Basic;Peasant Hollow;3100242
+Basic;Peasant Hollow;3100243
+Basic;Peasant Hollow;3100246
+Basic;Peasant Hollow;3100247
+Basic;Peasant Hollow;3100268
+Basic;Peasant Hollow;3100269
+Basic;Peasant Hollow;3100270
+Basic;Peasant Hollow;3100271
+Basic;Peasant Hollow;3100280
+Basic;Peasant Hollow;3100281
+Basic;Peasant Hollow;3100295
+Basic;Peasant Hollow;3100602
+Basic;Skeleton;3100380
+Basic;Skeleton;3100381
+Basic;Skeleton;3100382
+Basic;Skeleton;3100384
+Basic;Skeleton;3100385
+Basic;Skeleton;3100386
+Basic;Skeleton;3100387
+Basic;Starved Hound;2888071
+Basic;Starved Hound;2888072
+Basic;Starved Hound;3100203
+Basic;Starved Hound;3100204
+Basic;Starved Hound;3100504
+Basic;Starved Hound;3100505
+Basic;Starved Hound;3100506
+Basic;Starved Hound;3100507
+Basic;Starved Hound;3100508
+Basic;Starved Hound;3100590
+Basic;Starved Hound;3100592
+Basic;Thrall;2888052
+Basic;Thrall;2888053
+Basic;Thrall;2888054
+Basic;Thrall;3100401
+Basic;Thrall;3100403
+Basic;Thrall;3100404
+Basic;Thrall;3100405
+Basic;Thrall;3100406
+Basic;Thrall;3100407
+Basic;Thrall;3100411
+Basic;Thrall;3100412
+Basic;Thrall;3100413
+Basic;Thrall;3100416
+Basic;Thrall;3100417
+Basic;Thrall;3100433
+Basic;Thrall;3100434
+# Archdragon Peak
+Basic;Crystal Lizard;3200259
+Basic;Large Serpent-Man;3200211
+Basic;Large Serpent-Man;3200228
+Basic;Large Serpent-Man;3200231
+Basic;Large Serpent-Man;3200244
+Basic;Large Serpent-Man;3200260
+Basic;Large Serpent-Man;3200261
+Basic;Large Serpent-Man;3200262
+Basic;Rock Lizard;3200500
+Basic;Rock Lizard;3200501
+Basic;Rock Lizard;3200504
+Basic;Rock Lizard;3200505
+Basic;Rock Lizard;3200506
+Basic;Rock Lizard;3200508
+Basic;Rock Lizard;3200509
+Basic;Rock Lizard;3200510
+Basic;Rock Lizard;3200511
+Basic;Rock Lizard;3200512
+Basic;Rock Lizard;3200513
+Basic;Serpent-Man;3200200
+Basic;Serpent-Man;3200201
+Basic;Serpent-Man;3200202
+Basic;Serpent-Man;3200203
+Basic;Serpent-Man;3200204
+Basic;Serpent-Man;3200205
+Basic;Serpent-Man;3200210
+Basic;Serpent-Man;3200212
+Basic;Serpent-Man;3200220
+Basic;Serpent-Man;3200221
+Basic;Serpent-Man;3200222
+Basic;Serpent-Man;3200223
+Basic;Serpent-Man;3200224
+Basic;Serpent-Man;3200225
+Basic;Serpent-Man;3200226
+Basic;Serpent-Man;3200227
+Basic;Serpent-Man;3200229
+Basic;Serpent-Man;3200230
+Basic;Serpent-Man;3200232
+Basic;Serpent-Man;3200233
+Basic;Serpent-Man;3200236
+Basic;Serpent-Man;3200237
+Basic;Serpent-Man;3200240
+Basic;Serpent-Man;3200241
+Basic;Serpent-Man;3200242
+Basic;Serpent-Man;3200243
+Basic;Serpent-Man;3200245
+Basic;Serpent-Man;3200246
+Basic;Serpent-Man;3200263
+Basic;Serpent-Man;3200264
+Basic;Serpent-Man;3200265
+Basic;Serpent-Man;3200266
+Basic;Serpent-Man;3200267
+Basic;Serpent-Man;3200269
+Basic;Serpent-Man Summoner;3200235
+Basic;Serpent-Man Summoner;3200255
+# Farron Keep
+Basic;Basilisk;2888132
+Basic;Basilisk;2888133
+Basic;Basilisk;2888134
+Basic;Basilisk;2888135
+Basic;Basilisk;2888136
+Basic;Basilisk;2888137
+Basic;Basilisk;2888138
+Basic;Basilisk;2888139
+Basic;Basilisk;2888140
+Basic;Basilisk;2888141
+Basic;Basilisk;2888142
+Basic;Black Knight;3300382
+Basic;Cathedral Evangelist;3300355
+Basic;Corvian;3300440
+Basic;Corvian;3300441
+Basic;Corvian;3300442
+Basic;Corvian;3300443
+Basic;Corvian;3300444
+Basic;Corvian;3300475
+Basic;Corvian;3300476
+Basic;Corvian;3300477
+Basic;Corvian;3300478
+Basic;Corvian;3300479
+Basic;Corvian;3300481
+Basic;Corvian;3300482
+Basic;Corvian;3300483
+Basic;Corvian;3300484
+Basic;Corvian;3300485
+Basic;Corvian;3300486
+Basic;Corvian;3300487
+Basic;Corvian;3300488
+Basic;Corvian;3300489
+Basic;Crystal Lizard;3300385
+Basic;Crystal Lizard;3300386
+Basic;Crystal Lizard;3300387
+Basic;Crystal Lizard;3300388
+Basic;Crystal Lizard;3300389
+Basic;Crystal Lizard;3300390
+Basic;Crystal Lizard;3300391
+Basic;Darkwraith;3300372
+Basic;Darkwraith;3300373
+Basic;Darkwraith;3300381
+Basic;Elder Ghru;3300490
+Basic;Elder Ghru;3300491
+Basic;Elder Ghru;3300492
+Basic;Elder Ghru;3300493
+Basic;Ghru Grunt;3300400
+Basic;Ghru Grunt;3300401
+Basic;Ghru Grunt;3300402
+Basic;Ghru Grunt;3300403
+Basic;Ghru Grunt;3300404
+Basic;Ghru Grunt;3300405
+Basic;Ghru Grunt;3300406
+Basic;Ghru Grunt;3300407
+Basic;Ghru Grunt;3300408
+Basic;Ghru Grunt;3300410
+Basic;Ghru Grunt;3300411
+Basic;Ghru Grunt;3300412
+Basic;Ghru Grunt;3300413
+Basic;Ghru Grunt;3300414
+Basic;Ghru Grunt;3300415
+Basic;Ghru Grunt;3300416
+Basic;Ghru Grunt;3300417
+Basic;Ghru Grunt;3300418
+Basic;Ghru Grunt;3300419
+Basic;Ghru Grunt;3300420
+Basic;Ghru Grunt;3300421
+Basic;Ghru Grunt;3300422
+Basic;Ghru Grunt;3300423
+Basic;Ghru Grunt;3300424
+Basic;Ghru Grunt;3300425
+Basic;Ghru Grunt;3300426
+Basic;Ghru Grunt;3300427
+Basic;Ghru Grunt;3300428
+Basic;Ghru Grunt;3300429
+Basic;Ghru Grunt;3300430
+Basic;Ghru Grunt;3300431
+Basic;Ghru Grunt;3300432
+Basic;Ghru Grunt;3300433
+Basic;Ghru Grunt;3300434
+Basic;Ghru Grunt;3300435
+Basic;Greater Crab;3300201
+Basic;Hollow Manservant;3300340
+Basic;Hollow Manservant;3300341
+Basic;Hollow Soldier;3300550
+Basic;Hollow Soldier;3300551
+Basic;Hollow Soldier;3300552
+Basic;Hollow Soldier;3300553
+Basic;Hollow Soldier;3300554
+Basic;Hollow Soldier;3300555
+Basic;Hollow Soldier;3300556
+Basic;Large Starved Hound;2888128
+Basic;Large Starved Hound;2888129
+Basic;Large Starved Hound;2888130
+Basic;Lesser Crab;2888143
+Basic;Lesser Crab;2888144
+Basic;Lesser Crab;2888145
+Basic;Lesser Crab;2888146
+Basic;Lesser Crab;2888147
+Basic;Lesser Crab;2888148
+Basic;Lesser Crab;2888149
+Basic;Lesser Crab;2888150
+Basic;Lesser Crab;2888151
+Basic;Lesser Crab;2888152
+Basic;Lesser Crab;2888153
+Basic;Lesser Crab;2888154
+Basic;Lesser Crab;2888155
+Basic;Lesser Crab;2888156
+Basic;Lesser Crab;2888157
+Basic;Lesser Crab;2888158
+Basic;Lesser Crab;3300210
+Basic;Lesser Crab;3300211
+Basic;Lesser Crab;3300212
+Basic;Lycanthrope;3300230
+Basic;Lycanthrope;3300231
+Basic;Lycanthrope;3300234
+Basic;Lycanthrope;3300235
+Basic;Lycanthrope;3300236
+Basic;Lycanthrope Hunter;3300250
+Basic;Lycanthrope Hunter;3300252
+Basic;Lycanthrope Hunter;3300262
+Basic;Lycanthrope Hunter;3300263
+Basic;Lycanthrope Hunter;3300264
+Basic;Lycanthrope Hunter;3300265
+Basic;Lycanthrope Hunter;3300266
+Basic;Lycanthrope Hunter;3300267
+Basic;Lycanthrope Hunter;3300269
+Basic;Lycanthrope Hunter;3300270
+Basic;Lycanthrope Hunter;3300271
+Basic;Lycanthrope Hunter;3300272
+Basic;Lycanthrope Hunter;3300273
+Basic;Lycanthrope Hunter;3300274
+Basic;Lycanthrope Hunter;3300281
+Basic;Lycanthrope Hunter;3300283
+Basic;Lycanthrope Hunter;3300284
+Basic;Lycanthrope Hunter;3300285
+Basic;Lycanthrope Hunter;3300286
+Basic;Maggot Belly Starved Hound;2888131
+Basic;Poisonhorn Bug;2888159
+Basic;Poisonhorn Bug;2888160
+Basic;Poisonhorn Bug;2888161
+Basic;Poisonhorn Bug;2888162
+Basic;Poisonhorn Bug;2888163
+Basic;Poisonhorn Bug;2888164
+Basic;Poisonhorn Bug;2888165
+Basic;Poisonhorn Bug;2888166
+Basic;Poisonhorn Bug;2888167
+Basic;Poisonhorn Bug;2888168
+Basic;Poisonhorn Bug;2888169
+Basic;Poisonhorn Bug;2888170
+Basic;Poisonhorn Bug;2888171
+Basic;Poisonhorn Bug;2888172
+Basic;Poisonhorn Bug;2888173
+Basic;Poisonhorn Bug;2888174
+Basic;Poisonhorn Bug;2888175
+Basic;Poisonhorn Bug;2888176
+Basic;Poisonhorn Bug;2888177
+Basic;Road of Sacrifices Hollow Soldier;3300300
+Basic;Road of Sacrifices Hollow Soldier;3300301
+Basic;Road of Sacrifices Hollow Soldier;3300302
+Basic;Road of Sacrifices Hollow Soldier;3300303
+Basic;Road of Sacrifices Hollow Soldier;3300304
+Basic;Road of Sacrifices Hollow Soldier;3300305
+Basic;Road of Sacrifices Hollow Soldier;3300306
+Basic;Road of Sacrifices Hollow Soldier;3300307
+Basic;Road of Sacrifices Hollow Soldier;3300309
+Basic;Road of Sacrifices Hollow Soldier;3300310
+Basic;Road of Sacrifices Hollow Soldier;3300311
+Basic;Road of Sacrifices Hollow Soldier;3300312
+Basic;Road of Sacrifices Hollow Soldier;3300313
+Basic;Road of Sacrifices Hollow Soldier;3300314
+Basic;Road of Sacrifices Sorcerer;3300330
+Basic;Road of Sacrifices Sorcerer;3300331
+Basic;Road of Sacrifices Sorcerer;3300332
+Basic;Road of Sacrifices Sorcerer;3300333
+Basic;Rotten Slug;2888081
+Basic;Rotten Slug;2888082
+Basic;Rotten Slug;2888083
+Basic;Rotten Slug;2888084
+Basic;Rotten Slug;2888085
+Basic;Rotten Slug;2888086
+Basic;Rotten Slug;2888087
+Basic;Rotten Slug;2888088
+Basic;Rotten Slug;2888089
+Basic;Rotten Slug;2888090
+Basic;Rotten Slug;2888091
+Basic;Rotten Slug;2888092
+Basic;Rotten Slug;2888093
+Basic;Rotten Slug;2888094
+Basic;Rotten Slug;2888095
+Basic;Rotten Slug;2888096
+Basic;Rotten Slug;2888097
+Basic;Rotten Slug;2888098
+Basic;Rotten Slug;2888099
+Basic;Rotten Slug;2888100
+Basic;Rotten Slug;2888101
+Basic;Rotten Slug;2888102
+Basic;Rotten Slug;2888103
+Basic;Rotten Slug;2888104
+Basic;Rotten Slug;2888105
+Basic;Rotten Slug;2888106
+Basic;Rotten Slug;2888107
+Basic;Rotten Slug;2888108
+Basic;Rotten Slug;2888109
+Basic;Rotten Slug;2888110
+Basic;Rotten Slug;2888111
+Basic;Rotten Slug;2888112
+Basic;Rotten Slug;2888113
+Basic;Rotten Slug;2888114
+Basic;Rotten Slug;2888115
+Basic;Rotten Slug;2888116
+Basic;Rotten Slug;2888117
+Basic;Rotten Slug;2888118
+Basic;Rotten Slug;2888119
+Basic;Rotten Slug;2888120
+Basic;Rotten Slug;2888121
+Basic;Rotten Slug;2888122
+Basic;Rotten Slug;2888123
+Basic;Rotten Slug;2888124
+Basic;Rotten Slug;2888125
+Basic;Rotten Slug;2888126
+Basic;Rotten Slug;3300500
+Basic;Rotten Slug;3300501
+Basic;Rotten Slug;3300502
+Basic;Rotten Slug;3300503
+Basic;Rotten Slug;3300504
+Basic;Rotten Slug;3300505
+Basic;Rotten Slug;3300506
+Basic;Rotten Slug;3300507
+Basic;Rotten Slug;3300508
+# Grand Archives
+Basic;Archives Gargoyle;3410250
+Basic;Archives Gargoyle;3410251
+Basic;Archives Gargoyle;3410252
+Basic;Archives Gargoyle;3410253
+Basic;Archives Gargoyle;3410254
+Basic;Corpse-grub;2888197
+Basic;Corvian;3410400
+Basic;Corvian;3410401
+Basic;Corvian;3410402
+Basic;Corvian;3410405
+Basic;Corvian;3410407
+Basic;Crystal Lizard;3410370
+Basic;Crystal Lizard;3410371
+Basic;Crystal Lizard;3410372
+Basic;Crystal Lizard;3410373
+Basic;Crystal Lizard;3410374
+Basic;Crystal Lizard;3410375
+Basic;Crystal Lizard;3410376
+Basic;Crystal Lizard;3410377
+Basic;Grand Archives Hollow Soldier;2888178
+Basic;Grand Archives Hollow Soldier;2888179
+Basic;Grand Archives Hollow Soldier;3410550
+Basic;Grand Archives Hollow Soldier;3410551
+Basic;Grand Archives Hollow Soldier;3410552
+Basic;Grand Archives Hollow Soldier;3410553
+Basic;Grand Archives Hollow Soldier;3410554
+Basic;Grand Archives Hollow Soldier;3410555
+Basic;Grand Archives Hollow Soldier;3410556
+Basic;Grand Archives Hollow Soldier;3410557
+Basic;Grand Archives Hollow Soldier;3410558
+Basic;Grand Archives Hollow Soldier;3410559
+Basic;Grand Archives Scholar;2888186
+Basic;Grand Archives Scholar;2888187
+Basic;Grand Archives Scholar;2888188
+Basic;Grand Archives Scholar;2888189
+Basic;Grand Archives Scholar;2888190
+Basic;Grand Archives Scholar;2888191
+Basic;Grand Archives Scholar;2888192
+Basic;Grand Archives Scholar;2888193
+Basic;Grand Archives Scholar;2888194
+Basic;Grand Archives Scholar;2888195
+Basic;Grand Archives Scholar;2888196
+Basic;Grand Archives Scholar;3410600
+Basic;Grand Archives Scholar;3410601
+Basic;Grand Archives Scholar;3410602
+Basic;Grand Archives Scholar;3410603
+Basic;Lothric Castle Lothric Knight;2888183
+Basic;Lothric Castle Lothric Knight;2888184
+Basic;Lothric Castle Lothric Knight;2888185
+Basic;Red-Eyed Lothric Knight;3410420
+Basic;Red-Eyed Lothric Knight;3410421
+Basic;Red-Eyed Lothric Knight;3410422
+Basic;Red-Eyed Lothric Knight;3410423
+Basic;Thrall;2888180
+Basic;Thrall;2888181
+Basic;Thrall;2888182
+Basic;Thrall;3410302
+Basic;Thrall;3410303
+Basic;Thrall;3410304
+Basic;Thrall;3410305
+Basic;Thrall;3410308
+Basic;Thrall;3410311
+Basic;Thrall;3410313
+Basic;Thrall;3410314
+Basic;Thrall;3410315
+Basic;Thrall;3410316
+Basic;Winged Knight;3410500
+Basic;Winged Knight;3410501
+Basic;Winged Knight;3410502
+# Cathedral
+Basic;Anor Londo Writhing Flesh;3500340
+Basic;Anor Londo Writhing Flesh;3500344
+Basic;Anor Londo Writhing Flesh;3500349
+Basic;Anor Londo Writhing Flesh;3500351
+Basic;Anor Londo Writhing Flesh;3500352
+Basic;Anor Londo Writhing Flesh;3500353
+Basic;Anor Londo Writhing Flesh;3500354
+Basic;Anor Londo Writhing Flesh;3500355
+Basic;Anor Londo Writhing Flesh;3500356
+Basic;Anor Londo Writhing Flesh;3500357
+Basic;Anor Londo Writhing Flesh;3500358
+Basic;Anor Londo Writhing Flesh;3500359
+Basic;Cathedral Deacon;3500582
+Basic;Cathedral Deacon;3500583
+Basic;Cathedral Deacon;3500584
+Basic;Cathedral Deacon;3500585
+Basic;Cathedral Deacon;3500586
+Basic;Cathedral Deacon;3500587
+Basic;Cathedral Deacon;3500588
+Basic;Cathedral Deacon;3500589
+Basic;Cathedral Evangelist;2888202
+Basic;Cathedral Evangelist;3500290
+Basic;Cathedral Evangelist;3500291
+Basic;Cathedral Hollow Soldier;3500201
+Basic;Cathedral Hollow Soldier;3500202
+Basic;Cathedral Hollow Soldier;3500203
+Basic;Cathedral Hollow Soldier;3500204
+Basic;Cathedral Hollow Soldier;3500205
+Basic;Cathedral Hollow Soldier;3500206
+Basic;Cathedral Hollow Soldier;3500207
+Basic;Cathedral Hollow Soldier;3500208
+Basic;Cathedral Hollow Soldier;3500209
+Basic;Cathedral Hollow Soldier;3500210
+Basic;Cathedral Hollow Soldier;3500211
+Basic;Cathedral Hollow Soldier;3500212
+Basic;Cathedral Hollow Soldier;3500213
+Basic;Cathedral Hollow Soldier;3500214
+Basic;Cathedral Hollow Soldier;3500215
+Basic;Cathedral Hollow Soldier;3500216
+Basic;Cathedral Hollow Soldier;3500217
+Basic;Cathedral Hollow Soldier;3500218
+Basic;Cathedral Hollow Soldier;3500219
+Basic;Cathedral Hollow Soldier;3500220
+Basic;Cathedral Hollow Soldier;3500221
+Basic;Cathedral Hollow Soldier;3500226
+Basic;Cathedral Hollow Soldier;3500227
+Basic;Cathedral Hollow Soldier;3500228
+Basic;Cathedral Hollow Soldier;3500229
+Basic;Cathedral Hollow Soldier;3500230
+Basic;Cathedral Hollow Soldier;3500231
+Basic;Cathedral Hollow Soldier;3500233
+Basic;Cathedral Hollow Soldier;3500234
+Basic;Cathedral Hollow Soldier;3500235
+Basic;Cathedral Hollow Soldier;3500236
+Basic;Cathedral Hollow Soldier;3500238
+Basic;Cathedral Hollow Soldier;3500240
+Basic;Cathedral Hollow Soldier;3500241
+Basic;Cathedral Hollow Soldier;3500242
+Basic;Cathedral Hollow Soldier;3500243
+Basic;Cathedral Hollow Soldier;3500244
+Basic;Cathedral Hollow Soldier;3500248
+Basic;Cathedral Hollow Soldier;3500249
+Basic;Cathedral Hollow Soldier;3500250
+Basic;Cathedral Hollow Soldier;3500255
+Basic;Cathedral Hollow Soldier;3500257
+Basic;Cathedral Hollow Soldier;3500258
+Basic;Cathedral Knight;3500310
+Basic;Cathedral Knight;3500311
+Basic;Cathedral Knight;3500312
+Basic;Cathedral Knight;3500315
+Basic;Cathedral Knight;3500316
+Basic;Cathedral Knight;3500317
+Basic;Cathedral Knight;3500318
+Basic;Cathedral Large Hollow Soldier;3500260
+Basic;Cathedral Large Hollow Soldier;3500261
+Basic;Cathedral Large Hollow Soldier;3500262
+Basic;Cathedral Large Hollow Soldier;3500263
+Basic;Corpse-grub;3500650
+Basic;Corpse-grub;3500651
+Basic;Corpse-grub;3500652
+Basic;Corpse-grub;3500653
+Basic;Corpse-grub;3500654
+Basic;Corpse-grub;3500655
+Basic;Corpse-grub;3500656
+Basic;Corpse-grub;3500657
+Basic;Corpse-grub;3500658
+Basic;Corpse-grub;3500659
+Basic;Corpse-grub;3500661
+Basic;Corpse-grub;3500662
+Basic;Corpse-grub;3500663
+Basic;Corpse-grub;3500666
+Basic;Corpse-grub;3500667
+Basic;Corpse-grub;3500668
+Basic;Corpse-grub;3500669
+Basic;Corpse-grub;3500670
+Basic;Crystal Lizard;3500372
+Basic;Crystal Lizard;3500373
+Basic;Grave Warden;3500321
+Basic;Grave Warden;3500325
+Basic;Grave Warden;3500326
+Basic;Infested Corpse;3500500
+Basic;Infested Corpse;3500501
+Basic;Infested Corpse;3500502
+Basic;Infested Corpse;3500503
+Basic;Infested Corpse;3500509
+Basic;Large Starved Hound;3500280
+Basic;Large Starved Hound;3500281
+Basic;Large Starved Hound;3500282
+Basic;Large Starved Hound;3500283
+Basic;Large Starved Hound;3500284
+Basic;Mimic Chest;3500360
+Basic;Reanimated Corpse;3500401
+Basic;Reanimated Corpse;3500402
+Basic;Reanimated Corpse;3500404
+Basic;Reanimated Corpse;3500405
+Basic;Reanimated Corpse;3500406
+Basic;Reanimated Corpse;3500407
+Basic;Reanimated Corpse;3500409
+Basic;Reanimated Corpse;3500410
+Basic;Reanimated Corpse;3500411
+Basic;Reanimated Corpse;3500412
+Basic;Reanimated Corpse;3500413
+Basic;Reanimated Corpse;3500414
+Basic;Reanimated Corpse;3500415
+Basic;Reanimated Corpse;3500416
+Basic;Reanimated Corpse;3500417
+Basic;Reanimated Corpse;3500418
+Basic;Reanimated Corpse;3500419
+Basic;Reanimated Corpse;3500420
+Basic;Reanimated Corpse;3500421
+Basic;Reanimated Corpse;3500422
+Basic;Reanimated Corpse;3500423
+Basic;Reanimated Corpse;3500424
+Basic;Reanimated Corpse;3500426
+Basic;Reanimated Corpse;3500427
+Basic;Reanimated Corpse;3500428
+Basic;Reanimated Corpse;3500429
+Basic;Reanimated Corpse;3500430
+Basic;Reanimated Corpse;3500434
+Basic;Reanimated Corpse;3500435
+Basic;Reanimated Corpse;3500436
+Basic;Reanimated Corpse;3500437
+Basic;Reanimated Corpse;3500438
+Basic;Reanimated Corpse;3500439
+Basic;Reanimated Corpse;3500440
+Basic;Reanimated Corpse;3500441
+Basic;Reanimated Corpse;3500442
+Basic;Reanimated Corpse;3500443
+Basic;Reanimated Corpse;3500444
+Basic;Reanimated Corpse;3500447
+Basic;Reanimated Corpse;3500448
+Basic;Reanimated Corpse;3500450
+Basic;Reanimated Corpse;3500451
+Basic;Reanimated Corpse;3500452
+Basic;Reanimated Corpse;3500453
+Basic;Reanimated Corpse;3500454
+Basic;Reanimated Corpse;3500455
+Basic;Reanimated Corpse;3500456
+Basic;Reanimated Corpse;3500460
+Basic;Reanimated Corpse;3500461
+Basic;Reanimated Corpse;3500463
+Basic;Reanimated Corpse;3500464
+Basic;Reanimated Corpse;3500465
+Basic;Reanimated Corpse;3500471
+Basic;Reanimated Corpse;3500472
+Basic;Reanimated Corpse;3500473
+Basic;Reanimated Corpse;3500474
+Basic;Reanimated Corpse;3500475
+Basic;Reanimated Corpse;3500476
+Basic;Reanimated Corpse;3500477
+Basic;Reanimated Corpse;3500479
+Basic;Reanimated Corpse;3500480
+Basic;Reanimated Corpse;3500481
+Basic;Reanimated Corpse;3500482
+Basic;Reanimated Corpse;3500483
+Basic;Reanimated Corpse;3500484
+Basic;Reanimated Corpse;3500485
+Basic;Reanimated Corpse;3500487
+Basic;Reanimated Corpse;3500488
+Basic;Reanimated Corpse;3500489
+Basic;Reanimated Corpse;3500490
+Basic;Reanimated Corpse;3500491
+Basic;Reanimated Corpse;3500492
+Basic;Reanimated Corpse;3500493
+Basic;Reanimated Corpse;3500494
+Basic;Reanimated Corpse;3500495
+Basic;Reanimated Corpse;3500496
+Basic;Reanimated Corpse;3500497
+Basic;Reanimated Corpse;3500498
+Basic;Reanimated Corpse;3500499
+Basic;Thrall;2888200
+Basic;Thrall;2888201
+Basic;Thrall;3500600
+Basic;Thrall;3500601
+Basic;Thrall;3500604
+Basic;Thrall;3500606
+Basic;Thrall;3500607
+Basic;Thrall;3500608
+Basic;Thrall;3500609
+Basic;Thrall;3500612
+Basic;Thrall;3500613
+Basic;Thrall;3500616
+Basic;Thrall;3500617
+Basic;Thrall;3500618
+Basic;Thrall;3500620
+Basic;Thrall;3500622
+Basic;Thrall;3500623
+Basic;Thrall;3500627
+Basic;Thrall;3500628
+Basic;Thrall;3500629
+Basic;Thrall;3500633
+Basic;Thrall;3500634
+Basic;Thrall;3500637
+Basic;Thrall;3500638
+Basic;Thrall;3500639
+Basic;Thrall;3500640
+Basic;Thrall;3500641
+Basic;Thrall;3500642
+# Irithyll
+Basic;Anor Londo Writhing Flesh;2888238
+Basic;Anor Londo Writhing Flesh;2888239
+Basic;Anor Londo Writhing Flesh;2888240
+Basic;Anor Londo Writhing Flesh;2888241
+Basic;Anor Londo Writhing Flesh;2888242
+Basic;Anor Londo Writhing Flesh;3700390
+Basic;Anor Londo Writhing Flesh;3700391
+Basic;Anor Londo Writhing Flesh;3700392
+Basic;Anor Londo Writhing Flesh;3700393
+Basic;Anor Londo Writhing Flesh;3700394
+Basic;Anor Londo Writhing Flesh;3700395
+Basic;Anor Londo Writhing Flesh;3700396
+Basic;Anor Londo Writhing Flesh;3700397
+Basic;Anor Londo Writhing Flesh;3700398
+Basic;Anor Londo Writhing Flesh;3700399
+Basic;Cathedral Evangelist;3700350
+Basic;Corvian;3700405
+Basic;Crystal Lizard;3700300
+Basic;Crystal Lizard;3700301
+Basic;Crystal Lizard;3700302
+Basic;Crystal Lizard;3700303
+Basic;Crystal Lizard;3700304
+Basic;Fire Witch;2888257
+Basic;Fire Witch;3700230
+Basic;Fire Witch;3700231
+Basic;Fire Witch;3700232
+Basic;Fire Witch;3700233
+Basic;Irirthyll Deacon;2888252
+Basic;Irirthyll Deacon;2888253
+Basic;Irirthyll Deacon;2888254
+Basic;Irirthyll Deacon;2888255
+Basic;Irirthyll Deacon;2888256
+Basic;Irirthyll Deacon;3700382
+Basic;Irirthyll Tall Deacon;2888245
+Basic;Irirthyll Tall Deacon;2888246
+Basic;Irirthyll Tall Deacon;2888247
+Basic;Irirthyll Tall Deacon;2888248
+Basic;Irirthyll Tall Deacon;2888249
+Basic;Irirthyll Tall Deacon;2888250
+Basic;Irirthyll Tall Deacon;2888251
+Basic;Irirthyll Tall Deacon;3700381
+Basic;Irithyll Giant Slave;3700325
+Basic;Irithyll Giant Slave;3700326
+Basic;Irithyll Starved Hound;3700252
+Basic;Irithyll Starved Hound;3700253
+Basic;Irithyll Starved Hound;3700254
+Basic;Irithyll Starved Hound;3700255
+Basic;Irithyll Starved Hound;3700256
+Basic;Irithyll Starved Hound;3700257
+Basic;Irithyll Starved Hound;3700258
+Basic;Irithyll Starved Hound;3700259
+Basic;Irithyllian Slave;2888205
+Basic;Irithyllian Slave;2888206
+Basic;Irithyllian Slave;2888207
+Basic;Irithyllian Slave;2888208
+Basic;Irithyllian Slave;2888209
+Basic;Irithyllian Slave;2888210
+Basic;Irithyllian Slave;2888211
+Basic;Irithyllian Slave;2888212
+Basic;Irithyllian Slave;2888213
+Basic;Irithyllian Slave;2888214
+Basic;Irithyllian Slave;2888215
+Basic;Irithyllian Slave;2888216
+Basic;Irithyllian Slave;2888217
+Basic;Irithyllian Slave;2888218
+Basic;Irithyllian Slave;2888219
+Basic;Irithyllian Slave;2888220
+Basic;Irithyllian Slave;2888221
+Basic;Irithyllian Slave;2888222
+Basic;Irithyllian Slave;2888223
+Basic;Irithyllian Slave;2888224
+Basic;Irithyllian Slave;2888225
+Basic;Irithyllian Slave;2888226
+Basic;Irithyllian Slave;2888227
+Basic;Irithyllian Slave;2888228
+Basic;Irithyllian Slave;2888229
+Basic;Irithyllian Slave;2888230
+Basic;Irithyllian Slave;2888231
+Basic;Irithyllian Slave;2888232
+Basic;Irithyllian Slave;3700260
+Basic;Irithyllian Slave;3700261
+Basic;Irithyllian Slave;3700262
+Basic;Irithyllian Slave;3700263
+Basic;Irithyllian Slave;3700264
+Basic;Irithyllian Slave;3700265
+Basic;Irithyllian Slave;3700266
+Basic;Irithyllian Slave;3700271
+Basic;Irithyllian Slave;3700273
+Basic;Irithyllian Slave;3700274
+Basic;Irithyllian Slave;3700275
+Basic;Irithyllian Slave;3700276
+Basic;Irithyllian Slave;3700277
+Basic;Irithyllian Slave;3700278
+Basic;Irithyllian Slave;3700279
+Basic;Irithyllian Slave;3700280
+Basic;Irithyllian Slave;3700281
+Basic;Irithyllian Slave;3700282
+Basic;Irithyllian Slave;3700283
+Basic;Irithyllian Slave;3700284
+Basic;Irithyllian Slave;3700285
+Basic;Irithyllian Slave;3700286
+Basic;Irithyllian Slave;3700287
+Basic;Irithyllian Slave;3700288
+Basic;Irithyllian Slave;3700289
+Basic;Irithyllian Slave;3700290
+Basic;Irithyllian Slave;3700291
+Basic;Irithyllian Slave;3700292
+Basic;Irithyllian Slave;3700293
+Basic;Irithyllian Slave;3700294
+Basic;Irithyllian Slave;3700295
+Basic;Irithyllian Slave;3700296
+Basic;Irithyllian Slave;3700297
+Basic;Irithyllian Slave;3700298
+Basic;Irithyllian Slave;3700299
+Basic;Mimic Chest;3700400
+Basic;Pontiff Knight;2888236
+Basic;Pontiff Knight;2888237
+Basic;Pontiff Knight;3700200
+Basic;Pontiff Knight;3700201
+Basic;Pontiff Knight;3700202
+Basic;Pontiff Knight;3700206
+Basic;Pontiff Knight;3700207
+Basic;Pontiff Knight;3700211
+Basic;Pontiff Knight;3700212
+Basic;Pontiff Knight;3700213
+Basic;Pontiff Knight;3700214
+Basic;Pontiff Knight;3700215
+Basic;Sewer Centipede;3700330
+Basic;Sewer Centipede;3700331
+Basic;Sewer Centipede;3700332
+Basic;Sewer Centipede;3700333
+Basic;Sewer Centipede;3700334
+Basic;Sewer Centipede;3700335
+Basic;Sewer Centipede;3700336
+Basic;Sewer Centipede;3700337
+Basic;Sewer Centipede;3700338
+Basic;Sewer Centipede;3700339
+Basic;Sewer Centipede;3700340
+Basic;Sewer Centipede;3700341
+Basic;Silver Knight;2888233
+Basic;Silver Knight;2888234
+Basic;Silver Knight;2888235
+Basic;Silver Knight;3700360
+Basic;Silver Knight;3700361
+Basic;Silver Knight;3700362
+Basic;Silver Knight;3700363
+Basic;Silver Knight;3700365
+Basic;Silver Knight;3700366
+Basic;Silver Knight;3700367
+Basic;Silver Knight;3700368
+Basic;Silver Knight;3700369
+Basic;Wide Deacon;2888243
+Basic;Wide Deacon;2888244
+Basic;Wide Deacon;3700380
+# Catacombs
+Basic;Basilisk;2888264
+Basic;Basilisk;2888265
+Basic;Basilisk;2888266
+Basic;Basilisk;2888267
+Basic;Basilisk;2888268
+Basic;Basilisk;2888269
+Basic;Basilisk;2888270
+Basic;Black Knight;3800391
+Basic;Black Knight;3800395
+Basic;Bonewheel Skeleton;2888261
+Basic;Bonewheel Skeleton;2888262
+Basic;Bonewheel Skeleton;2888263
+Basic;Bonewheel Skeleton;3800293
+Basic;Bonewheel Skeleton;3800294
+Basic;Bonewheel Skeleton;3800295
+Basic;Bonewheel Skeleton;3800296
+Basic;Carthus Curved Sword Skeleton;3800300
+Basic;Carthus Curved Sword Skeleton;3800302
+Basic;Carthus Curved Sword Skeleton;3800305
+Basic;Carthus Curved Sword Skeleton;3800306
+Basic;Carthus Curved Sword Skeleton;3800309
+Basic;Carthus Curved Sword Skeleton;3800311
+Basic;Carthus Curved Sword Skeleton;3800312
+Basic;Carthus Curved Sword Skeleton;3800313
+Basic;Carthus Shotel Skeleton;3800320
+Basic;Carthus Shotel Skeleton;3800321
+Basic;Carthus Shotel Skeleton;3800322
+Basic;Carthus Shotel Skeleton;3800324
+Basic;Carthus Shotel Skeleton;3800327
+Basic;Carthus Shotel Skeleton;3800328
+Basic;Catacombs Writhing Flesh;3800400
+Basic;Catacombs Writhing Flesh;3800401
+Basic;Catacombs Writhing Flesh;3800402
+Basic;Catacombs Writhing Flesh;3800403
+Basic;Catacombs Writhing Flesh;3800404
+Basic;Catacombs Writhing Flesh;3800405
+Basic;Catacombs Writhing Flesh;3800406
+Basic;Catacombs Writhing Flesh;3800407
+Basic;Catacombs Writhing Flesh;3800408
+Basic;Catacombs Writhing Flesh;3800409
+Basic;Catacombs Writhing Flesh;3800410
+Basic;Catacombs Writhing Flesh;3800411
+Basic;Catacombs Writhing Flesh;3800412
+Basic;Crystal Lizard;3800552
+Basic;Crystal Lizard;3800553
+Basic;Crystal Lizard;3800554
+Basic;Crystal Lizard;3800555
+Basic;Crystal Lizard;3800556
+Basic;Demon Cleric;3800340
+Basic;Demon Cleric;3800342
+Basic;Demon Cleric;3800343
+Basic;Demon Cleric;3800344
+Basic;Demonic Statue;3800530
+Basic;Demonic Statue;3800531
+Basic;Demonic Statue;3800532
+Basic;Greater Crab;3800490
+Basic;Greater Crab;3800491
+Basic;Greater Crab;3800492
+Basic;Greater Crab;3800493
+Basic;Greater Crab;3800494
+Basic;Greater Crab;3800495
+Basic;Greater Crab;3800496
+Basic;Hound Rat;3800454
+Basic;Hound Rat;3800455
+Basic;Hound Rat;3800456
+Basic;Hound Rat;3800457
+Basic;Hound Rat;3800458
+Basic;Hound Rat;3800462
+Basic;Hound Rat;3800463
+Basic;Hound Rat;3800464
+Basic;Hound Rat;3800465
+Basic;Hound Rat;3800466
+Basic;Hound Rat;3800470
+Basic;Hound Rat;3800471
+Basic;Hound Rat;3800472
+Basic;Hound Rat;3800473
+Basic;Hound Rat;3800474
+Basic;Hound Rat;3800475
+Basic;Large Hound Rat;3800481
+Basic;Large Hound Rat;3800483
+Basic;Lesser Crab;3800498
+Basic;Mimic Chest;3800550
+Basic;Skeleton;2888259
+Basic;Skeleton;2888260
+Basic;Skeleton;3800200
+Basic;Skeleton;3800201
+Basic;Skeleton;3800202
+Basic;Skeleton;3800203
+Basic;Skeleton;3800204
+Basic;Skeleton;3800205
+Basic;Skeleton;3800206
+Basic;Skeleton;3800207
+Basic;Skeleton;3800208
+Basic;Skeleton;3800209
+Basic;Skeleton;3800210
+Basic;Skeleton;3800211
+Basic;Skeleton;3800212
+Basic;Skeleton;3800213
+Basic;Skeleton;3800214
+Basic;Skeleton;3800215
+Basic;Skeleton;3800216
+Basic;Skeleton;3800217
+Basic;Skeleton;3800218
+Basic;Skeleton;3800219
+Basic;Skeleton;3800220
+Basic;Skeleton;3800221
+Basic;Skeleton;3800240
+Basic;Skeleton;3800241
+Basic;Skeleton;3800242
+Basic;Skeleton;3800243
+Basic;Skeleton;3800244
+Basic;Skeleton;3800245
+Basic;Skeleton;3800246
+Basic;Skeleton;3800248
+Basic;Skeleton;3800249
+Basic;Skeleton;3800252
+Basic;Skeleton;3800253
+Basic;Skeleton;3800255
+Basic;Skeleton;3800256
+Basic;Skeleton;3800257
+Basic;Skeleton;3800258
+Basic;Skeleton;3800259
+Basic;Skeleton;3800260
+Basic;Skeleton;3800263
+Basic;Skeleton;3800264
+Basic;Skeleton;3800265
+Basic;Skeleton;3800266
+Basic;Skeleton;3800267
+Basic;Skeleton;3800268
+Basic;Skeleton;3800269
+Basic;Skeleton;3800270
+Basic;Skeleton;3800271
+Basic;Skeleton;3800272
+Basic;Skeleton;3800273
+Basic;Skeleton;3800274
+Basic;Skeleton;3800278
+Basic;Skeleton;3800279
+Basic;Skeleton;3800280
+Basic;Skeleton;3800281
+Basic;Skeleton;3800282
+Basic;Skeleton;3800283
+Basic;Skeleton;3800284
+Basic;Skeleton;3800285
+Basic;Skeleton;3800286
+Basic;Skeleton;3800287
+Basic;Skeleton;3800288
+Basic;Smouldering Ghru Grunt;3800350
+Basic;Smouldering Ghru Grunt;3800351
+Basic;Smouldering Ghru Grunt;3800352
+Basic;Smouldering Ghru Grunt;3800353
+Basic;Smouldering Ghru Grunt;3800354
+Basic;Smouldering Ghru Grunt;3800356
+Basic;Smouldering Ghru Grunt;3800357
+Basic;Smouldering Ghru Grunt;3800358
+Basic;Smouldering Ghru Grunt;3800359
+Basic;Smouldering Ghru Grunt;3800360
+Basic;Smouldering Ghru Grunt;3800361
+Basic;Smouldering Ghru Grunt;3800362
+Basic;Smouldering Ghru Grunt;3800363
+Basic;Smouldering Ghru Grunt;3800364
+Basic;Smouldering Ghru Grunt;3800365
+Basic;Smouldering Ghru Grunt;3800366
+Basic;Smouldering Ghru Grunt;3800367
+Basic;Smouldering Writhing Flesh;3800420
+Basic;Smouldering Writhing Flesh;3800421
+Basic;Smouldering Writhing Flesh;3800422
+Basic;Smouldering Writhing Flesh;3800423
+Basic;Smouldering Writhing Flesh;3800424
+Basic;Smouldering Writhing Flesh;3800425
+Basic;Smouldering Writhing Flesh;3800426
+Basic;Smouldering Writhing Flesh;3800427
+Basic;Smouldering Writhing Flesh;3800428
+Basic;Smouldering Writhing Flesh;3800429
+Basic;Smouldering Writhing Flesh;3800430
+Basic;Smouldering Writhing Flesh;3800431
+Basic;Smouldering Writhing Flesh;3800432
+Basic;Smouldering Writhing Flesh;3800433
+Basic;Smouldering Writhing Flesh;3800434
+# Irithyll Dungeon
+Basic;Basilisk;3900321
+Basic;Basilisk;3900322
+Basic;Basilisk;3900323
+Basic;Basilisk;3900324
+Basic;Basilisk;3900325
+Basic;Cage Spider;3900271
+Basic;Cage Spider;3900272
+Basic;Cage Spider;3900273
+Basic;Cage Spider;3900274
+Basic;Cage Spider;3900275
+Basic;Cage Spider;3900276
+Basic;Cage Spider;3900277
+Basic;Crystal Lizard;3900340
+Basic;Crystal Lizard;3900341
+Basic;Crystal Lizard;3900342
+Basic;Crystal Lizard;3900343
+Basic;Hound Rat;3900300
+Basic;Hound Rat;3900301
+Basic;Hound Rat;3900302
+Basic;Hound Rat;3900303
+Basic;Hound Rat;3900304
+Basic;Hound Rat;3900305
+Basic;Hound Rat;3900306
+Basic;Hound Rat;3900307
+Basic;Hound Rat;3900308
+Basic;Hound Rat;3900309
+Basic;Hound Rat;3900310
+Basic;Hound Rat;3900311
+Basic;Hound Rat;3900312
+Basic;Hound Rat;3900313
+Basic;Hound Rat;3900314
+Basic;Hound Rat;3900317
+Basic;Hound Rat;3900318
+Basic;Infested Corpse;3900259
+Basic;Irirthyll Dungeon Peasant Hollow;3900280
+Basic;Irirthyll Dungeon Peasant Hollow;3900290
+Basic;Irirthyll Dungeon Peasant Hollow;3900291
+Basic;Irirthyll Dungeon Peasant Hollow;3900292
+Basic;Irirthyll Dungeon Peasant Hollow;3900293
+Basic;Irirthyll Dungeon Peasant Hollow;3900294
+Basic;Irirthyll Dungeon Peasant Hollow;3900295
+Basic;Irirthyll Dungeon Peasant Hollow;3900296
+Basic;Irirthyll Dungeon Peasant Hollow;3900297
+Basic;Irirthyll Dungeon Peasant Hollow;3900298
+Basic;Irirthyll Dungeon Peasant Hollow;3900299
+Basic;Jailer;2888274
+Basic;Jailer;2888275
+Basic;Jailer;2888276
+Basic;Jailer;2888277
+Basic;Jailer;2888278
+Basic;Jailer;2888279
+Basic;Jailer;2888280
+Basic;Jailer;2888281
+Basic;Jailer;3900200
+Basic;Jailer;3900201
+Basic;Jailer;3900202
+Basic;Jailer;3900203
+Basic;Jailer;3900204
+Basic;Jailer;3900205
+Basic;Jailer;3900206
+Basic;Jailer;3900207
+Basic;Jailer;3900210
+Basic;Jailer;3900213
+Basic;Jailer;3900214
+Basic;Jailer;3900215
+Basic;Jailer;3900216
+Basic;Jailer;3900217
+Basic;Jailer;3900218
+Basic;Jailer;3900219
+Basic;Jailer;3900220
+Basic;Jailer;3900221
+Basic;Jailer;3900222
+Basic;Jailer;3900223
+Basic;Jailer;3900225
+Basic;Jailer;3900226
+Basic;Jailer;3900392
+Basic;Jailer;3900393
+Basic;Jailer;3900394
+Basic;Jailer;3900395
+Basic;Large Hound Rat;3900315
+Basic;Large Hound Rat;3900316
+Basic;Lycanthrope;3900379
+Basic;Mimic Chest;3900350
+Basic;Mimic Chest;3900351
+Basic;Mimic Chest;3900352
+Basic;Mimic Chest;3900353
+Basic;Mimic Chest;3900354
+Basic;Mimic Chest;3900355
+Basic;Mimic Chest;3900356
+Basic;Monstrosity of Sin;3900370
+Basic;Monstrosity of Sin;3900371
+Basic;Monstrosity of Sin;3900372
+Basic;Monstrosity of Sin;3900373
+Basic;Profaned Capital Gargoyle;3900360
+Basic;Profaned Capital Gargoyle;3900361
+Basic;Profaned Capital Gargoyle;3900362
+Basic;Profaned Capital Gargoyle;3900363
+Basic;Profaned Capital Gargoyle;3900364
+Basic;Reanimated Corpse;2888271
+Basic;Reanimated Corpse;3900250
+Basic;Reanimated Corpse;3900251
+Basic;Reanimated Corpse;3900253
+Basic;Reanimated Corpse;3900254
+Basic;Reanimated Corpse;3900255
+Basic;Reanimated Corpse;3900256
+Basic;Reanimated Corpse;3900257
+Basic;Reanimated Corpse;3900262
+Basic;Reanimated Corpse;3900263
+Basic;Reanimated Corpse;3900264
+Basic;Reanimated Corpse;3900265
+Basic;Reanimated Corpse;3900267
+Basic;Reanimated Corpse;3900268
+Basic;Reanimated Corpse;3900269
+Basic;Sewer Centipede;2888272
+Basic;Sewer Centipede;2888273
+Basic;Sewer Centipede;3900330
+Basic;Sewer Centipede;3900331
+Basic;Sewer Centipede;3900332
+Basic;Sewer Centipede;3900333
+Basic;Sewer Centipede;3900334
+Basic;Sewer Centipede;3900335
+Basic;Sewer Centipede;3900336
+Basic;Sewer Centipede;3900337
+Basic;Sewer Centipede;3900338
+Basic;Sewer Centipede;3900339
+Basic;Wretch;3900230
+Basic;Wretch;3900231
+Basic;Wretch;3900233
+Basic;Wretch;3900234
+Basic;Wretch;3900240
+Basic;Wretch;3900241
+Basic;Wretch;3900242
+Basic;Wretch;3900243
+Basic;Wretch;3900244
+# Firelink Shrine
+Basic;Black Knight;4000300
+Basic;Black Knight;4000301
+Basic;Black Knight;4000302
+Basic;Black Knight;4000303
+Basic;Cemetery Hollow;4000202
+Basic;Cemetery Hollow;4000204
+Basic;Cemetery Hollow;4000205
+Basic;Cemetery Hollow;4000206
+Basic;Cemetery Hollow;4000207
+Basic;Cemetery Hollow;4000209
+Basic;Cemetery Hollow;4000210
+Basic;Cemetery Hollow;4000211
+Basic;Cemetery Hollow;4000212
+Basic;Cemetery Hollow;4000213
+Basic;Cemetery Hollow;4000214
+Basic;Cemetery Hollow;4000215
+Basic;Cemetery Hollow;4000216
+Basic;Cemetery Hollow;4000217
+Basic;Cemetery Hollow;4000218
+Basic;Cemetery Hollow;4000219
+Basic;Cemetery Hollow;4000220
+Basic;Cemetery Hollow;4000221
+Basic;Cemetery Hollow;4000239
+Basic;Cemetery Hollow;4000240
+Basic;Cemetery Hollow;4000241
+Basic;Cemetery Hollow;4000242
+Basic;Cemetery Hollow;4000243
+Basic;Cemetery Hollow;4000244
+Basic;Cemetery Hollow;4000247
+Basic;Cemetery Hollow;4000254
+Basic;Cemetery Hollow;4000256
+Basic;Cemetery Hollow;4000261
+Basic;Cemetery Hollow;4000262
+Basic;Cemetery Hollow;4000263
+Basic;Cemetery Hollow;4000265
+Basic;Cemetery Hollow;4000280
+Basic;Cemetery Hollow;4000281
+Basic;Cemetery Hollow;4000282
+Basic;Cemetery Hollow;4000283
+Basic;Cemetery Hollow;4000284
+Basic;Cemetery Hollow;4000285
+Basic;Cemetery Hollow;4000286
+Basic;Cemetery Hollow;4000287
+Basic;Cemetery Hollow;4000288
+Basic;Cemetery Hollow;4000289
+Basic;Corvian;4000352
+Basic;Corvian;4000355
+Basic;Corvian;4000356
+Basic;Corvian;4000357
+Basic;Crystal Lizard;4000390
+Basic;Grave Warden;4000330
+Basic;Grave Warden;4000331
+Basic;Large Starved Hound;4000360
+Basic;Starved Hound;4000361
+Basic;Starved Hound;4000362
+Basic;Starved Hound;4000363
+Basic;Starved Hound;4000364
+Basic;Starved Hound;4000365
+Basic;Starved Hound;4000366
+# Ariandel
+Basic;Ariandel Greater Crab;4500670;DLC
+Basic;Ariandel Greater Crab;4500671;DLC
+Basic;Ariandel Greater Crab;4500672;DLC
+Basic;Corvian;4500383;DLC
+Basic;Corvian;4500384;DLC
+Basic;Corvian;4500385;DLC
+Basic;Corvian;4500386;DLC
+Basic;Corvian Knight;4500401;DLC
+Basic;Corvian Knight;4500403;DLC
+Basic;Corvian Knight;4500404;DLC
+Basic;Corvian Knight;4500405;DLC
+Basic;Corvian Knight;4500407;DLC
+Basic;Corvian Settler;4500414;DLC
+Basic;Corvian Settler;4500416;DLC
+Basic;Corvian Settler;4500417;DLC
+Basic;Corvian Settler;4500418;DLC
+Basic;Corvian Settler;4500419;DLC
+Basic;Corvian Settler;4500420;DLC
+Basic;Corvian Settler;4500421;DLC
+Basic;Corvian Settler;4500422;DLC
+Basic;Corvian Settler;4500423;DLC
+Basic;Corvian Settler;4500424;DLC
+Basic;Corvian Settler;4500425;DLC
+Basic;Corvian Settler;4500426;DLC
+Basic;Corvian Settler;4500427;DLC
+Basic;Corvian Settler;4500428;DLC
+Basic;Corvian Settler;4500429;DLC
+Basic;Corvian Settler;4500430;DLC
+Basic;Corvian Settler;4500431;DLC
+Basic;Corvian Settler;4500432;DLC
+Basic;Corvian Settler;4500433;DLC
+Basic;Corvian Settler;4500434;DLC
+Basic;Corvian Settler;4500435;DLC
+Basic;Corvian Settler;4500437;DLC
+Basic;Corvian Settler;4500438;DLC
+Basic;Corvian Settler;4500440;DLC
+Basic;Corvian Settler;4500441;DLC
+Basic;Corvian Settler;4500443;DLC
+Basic;Corvian Settler;4500444;DLC
+Basic;Corvian Settler;4500448;DLC
+Basic;Corvian Settler;4500449;DLC
+Basic;Corvian Settler;4500450;DLC
+Basic;Corvian Settler;4500451;DLC
+Basic;Corvian Settler;4500452;DLC
+Basic;Corvian Settler;4500453;DLC
+Basic;Corvian Settler;4500454;DLC
+Basic;Corvian Settler;4500455;DLC
+Basic;Corvian Settler;4500456;DLC
+Basic;Corvian Settler;4500458;DLC
+Basic;Corvian Settler;4500459;DLC
+Basic;Corvian Settler;4500460;DLC
+Basic;Corvian Settler;4500461;DLC
+Basic;Corvian Settler;4500463;DLC
+Basic;Corvian Settler;4500464;DLC
+Basic;Corvian Settler;4500465;DLC
+Basic;Corvian Settler;4500466;DLC
+Basic;Corvian Settler;4500467;DLC
+Basic;Corvian Settler;4500468;DLC
+Basic;Corvian Settler;4500469;DLC
+Basic;Corvian Settler;4500470;DLC
+Basic;Corvian Settler;4500471;DLC
+Basic;Corvian Settler;4500472;DLC
+Basic;Corvian Settler;4500474;DLC
+Basic;Corvian Settler;4500475;DLC
+Basic;Corvian Settler;4500477;DLC
+Basic;Corvian Settler;4500478;DLC
+Basic;Corvian Settler;4500481;DLC
+Basic;Corvian Settler;4500483;DLC
+Basic;Corvian Settler;4500484;DLC
+Basic;Corvian Settler;4500485;DLC
+Basic;Corvian Settler;4500486;DLC
+Basic;Corvian Settler;4500487;DLC
+Basic;Corvian Settler;4500488;DLC
+Basic;Corvian Settler;4500489;DLC
+Basic;Corvian Settler;4500490;DLC
+Basic;Corvian Settler;4500491;DLC
+Basic;Corvian Settler;4500492;DLC
+Basic;Corvian Settler;4500493;DLC
+Basic;Corvian Settler;4500494;DLC
+Basic;Corvian Settler;4500495;DLC
+Basic;Corvian Settler;4500496;DLC
+Basic;Corvian Settler;4500497;DLC
+Basic;Crystal Lizard;4500680;DLC
+Basic;Crystal Lizard;4500682;DLC
+Basic;Crystal Lizard;4500684;DLC
+Basic;Crystal Lizard;4500685;DLC
+Basic;Crystal Lizard;4500687;DLC
+Basic;Crystal Lizard;4500688;DLC
+Basic;Crystal Lizard;4500689;DLC
+Basic;Farron Follower;4500520;DLC
+Basic;Farron Follower;4500523;DLC
+Basic;Farron Follower;4500524;DLC
+Basic;Farron Follower;4500525;DLC
+Basic;Farron Follower;4500526;DLC
+Basic;Farron Follower;4500527;DLC
+Basic;Farron Follower;4500528;DLC
+Basic;Farron Follower;4500529;DLC
+Basic;Farron Follower;4500530;DLC
+Basic;Farron Follower;4500531;DLC
+Basic;Farron Follower;4500532;DLC
+Basic;Farron Follower;4500533;DLC
+Basic;Farron Follower;4500534;DLC
+Basic;Farron Follower;4500535;DLC
+Basic;Farron Follower;4500537;DLC
+Basic;Farron Follower;4500538;DLC
+Basic;Farron Follower;4500539;DLC
+Basic;Farron Follower;4500540;DLC
+Basic;Farron Follower;4500541;DLC
+Basic;Farron Follower;4500542;DLC
+Basic;Farron Follower;4500543;DLC
+Basic;Farron Follower;4500544;DLC
+Basic;Farron Follower;4500545;DLC
+Basic;Farron Follower;4500546;DLC
+Basic;Farron Follower;4500547;DLC
+Basic;Farron Follower;4500548;DLC
+Basic;Farron Follower;4500549;DLC
+Basic;Farron Follower;4500552;DLC
+Basic;Farron Follower;4500553;DLC
+Basic;Farron Follower;4500554;DLC
+Basic;Farron Follower;4500555;DLC
+Basic;Farron Follower;4500557;DLC
+Basic;Farron Follower;4500558;DLC
+Basic;Farron Follower;4500559;DLC
+Basic;Farron Follower;4500566;DLC
+Basic;Farron Follower;4500567;DLC
+Basic;Farron Follower;4500568;DLC
+Basic;Farron Follower;4500569;DLC
+Basic;Farron Follower;4500570;DLC
+Basic;Farron Follower;4500571;DLC
+Basic;Farron Follower;4500572;DLC
+Basic;Farron Follower;4500574;DLC
+Basic;Farron Follower;4500575;DLC
+Basic;Farron Follower;4500576;DLC
+Basic;Farron Follower;4500577;DLC
+Basic;Farron Follower;4500579;DLC
+Basic;Farron Follower;4500581;DLC
+Basic;Farron Follower;4500582;DLC
+Basic;Farron Follower;4500585;DLC
+Basic;Farron Follower;4500586;DLC
+Basic;Farron Follower;4500587;DLC
+Basic;Farron Follower;4500588;DLC
+Basic;Farron Follower;4500589;DLC
+Basic;Giant Fly;4500600;DLC
+Basic;Giant Fly;4500602;DLC
+Basic;Giant Fly;4500603;DLC
+Basic;Giant Fly;4500604;DLC
+Basic;Giant Fly;4500605;DLC
+Basic;Giant Fly;4500606;DLC
+Basic;Giant Fly;4500608;DLC
+Basic;Giant Fly;4500609;DLC
+Basic;Giant Fly;4500610;DLC
+Basic;Giant Fly;4500611;DLC
+Basic;Giant Fly;4500613;DLC
+Basic;Giant Fly;4500614;DLC
+Basic;Giant Fly;4500616;DLC
+Basic;Giant Fly;4500617;DLC
+Basic;Giant Fly;4500618;DLC
+Basic;Giant Fly;4500619;DLC
+Basic;Giant Fly;4500620;DLC
+Basic;Giant Fly;4500621;DLC
+Basic;Giant Fly;4500622;DLC
+Basic;Giant Fly;4500623;DLC
+Basic;Giant Fly;4500624;DLC
+Basic;Giant Fly;4500626;DLC
+Basic;Giant Fly;4500627;DLC
+Basic;Giant Fly;4500628;DLC
+Basic;Giant Fly;4500629;DLC
+Basic;Giant Fly;4500630;DLC
+Basic;Giant Fly;4500631;DLC
+Basic;Giant Fly;4500632;DLC
+Basic;Giant Fly;4500633;DLC
+Basic;Giant Fly;4500634;DLC
+Basic;Giant Fly;4500636;DLC
+Basic;Giant Fly;4500637;DLC
+Basic;Giant Fly;4500638;DLC
+Basic;Giant Fly;4500639;DLC
+Basic;Giant Fly;4500640;DLC
+Basic;Giant Fly;4500641;DLC
+Basic;Giant Fly;4500642;DLC
+Basic;Giant Fly;4500643;DLC
+Basic;Giant Fly;4500644;DLC
+Basic;Giant Fly;4500645;DLC
+Basic;Giant Fly;4500646;DLC
+Basic;Giant Fly;4500647;DLC
+Basic;Giant Fly;4500648;DLC
+Basic;Giant Fly;4500649;DLC
+Basic;Giant Fly;4500650;DLC
+Basic;Giant Fly;4500651;DLC
+Basic;Giant Fly;4500652;DLC
+Basic;Giant Fly;4500653;DLC
+Basic;Larger Wolf;4500210;DLC
+Basic;Larger Wolf;4500211;DLC
+Basic;Larger Wolf;4500212;DLC
+Basic;Larger Wolf;4500213;DLC
+Basic;Larger Wolf;4500214;DLC
+Basic;Larger Wolf;4500215;DLC
+Basic;Larger Wolf;4500216;DLC
+Basic;Larger Wolf;4500217;DLC
+Basic;Larger Wolf;4500218;DLC
+Basic;Larger Wolf;4500219;DLC
+Basic;Larger Wolf;4500220;DLC
+Basic;Millwood Knight;4500500;DLC
+Basic;Millwood Knight;4500501;DLC
+Basic;Millwood Knight;4500503;DLC
+Basic;Millwood Knight;4500504;DLC
+Basic;Millwood Knight;4500506;DLC
+Basic;Millwood Knight;4500507;DLC
+Basic;Millwood Knight;4500509;DLC
+Basic;Millwood Knight;4500510;DLC
+Basic;Millwood Knight;4500511;DLC
+Basic;Millwood Knight;4500512;DLC
+Basic;Millwood Knight;4500513;DLC
+Basic;Millwood Knight;4500515;DLC
+Basic;Millwood Knight;4500516;DLC
+Basic;Millwood Knight;4500517;DLC
+Basic;Millwood Knight;4500518;DLC
+Basic;Millwood Knight;4500519;DLC
+Basic;Sewer Centipede;4500390;DLC
+Basic;Sewer Centipede;4500391;DLC
+Basic;Smaller Wolf;4500240;DLC
+Basic;Smaller Wolf;4500241;DLC
+Basic;Smaller Wolf;4500242;DLC
+Basic;Smaller Wolf;4500243;DLC
+Basic;Smaller Wolf;4500244;DLC
+Basic;Smaller Wolf;4500245;DLC
+Basic;Smaller Wolf;4500246;DLC
+Basic;Smaller Wolf;4500247;DLC
+Basic;Smaller Wolf;4500248;DLC
+Basic;Smaller Wolf;4500249;DLC
+Basic;Smaller Wolf;4500250;DLC
+Basic;Smaller Wolf;4500251;DLC
+Basic;Smaller Wolf;4500252;DLC
+Basic;Smaller Wolf;4500253;DLC
+Basic;Smaller Wolf;4500254;DLC
+Basic;Smaller Wolf;4500255;DLC
+Basic;Smaller Wolf;4500256;DLC
+Basic;Smaller Wolf;4500257;DLC
+Basic;Smaller Wolf;4500258;DLC
+Basic;Smaller Wolf;4500259;DLC
+Basic;Smaller Wolf;4500260;DLC
+Basic;Smaller Wolf;4500261;DLC
+Basic;Smaller Wolf;4500262;DLC
+Basic;Tree Woman;4500320;DLC
+Basic;Tree Woman;4500321;DLC
+Basic;Tree Woman;4500322;DLC
+Basic;Tree Woman;4500323;DLC
+Basic;Tree Woman;4500324;DLC
+Basic;Tree Woman;4500325;DLC
+Basic;Tree Woman;4500326;DLC
+Basic;Tree Woman;4500327;DLC
+Basic;Tree Woman;4500328;DLC
+Basic;Tree Woman;4500329;DLC
+Basic;Tree Woman;4500330;DLC
+Basic;Tree Woman;4500331;DLC
+Basic;Tree Woman;4500334;DLC
+Basic;Tree Woman;4500335;DLC
+Basic;Tree Woman;4500336;DLC
+Basic;Tree Woman;4500337;DLC
+Basic;Tree Woman;4500338;DLC
+Basic;Tree Woman;4500339;DLC
+Basic;Tree Woman;4500340;DLC
+Basic;Tree Woman;4500342;DLC
+Basic;Tree Woman;4500344;DLC
+Basic;Tree Woman;4500347;DLC
+Basic;Tree Woman;4500348;DLC
+Basic;Tree Woman;4500350;DLC
+Basic;Tree Woman;4500352;DLC
+Basic;Tree Woman;4500353;DLC
+Basic;Tree Woman;4500354;DLC
+# Dreg Heap
+Basic;Angel Pilgrim;5000210;DLC
+Basic;Angel Pilgrim;5000211;DLC
+Basic;Angel Pilgrim;5000212;DLC
+Basic;Dreg Heap Lothric Knight;5000222;DLC
+Basic;Dreg Heap Lothric Knight;5000223;DLC
+Basic;Dreg Heap Lothric Knight;5000224;DLC
+Basic;Dreg Heap Lothric Knight;5000225;DLC
+Basic;Dreg Heap Lothric Knight;5000226;DLC
+Basic;Dreg Heap Thrall;5000270;DLC
+Basic;Dreg Heap Thrall;5000271;DLC
+Basic;Dreg Heap Thrall;5000273;DLC
+Basic;Dreg Heap Thrall;5000274;DLC
+Basic;Dreg Heap Thrall;5000276;DLC
+Basic;Dreg Heap Thrall;5000279;DLC
+Basic;Dreg Heap Thrall;5000280;DLC
+Basic;Dreg Heap Thrall;5000282;DLC
+Basic;Dreg Heap Thrall;5000284;DLC
+Basic;Dreg Heap Thrall;5000286;DLC
+Basic;Dreg Heap Thrall;5000287;DLC
+Basic;Dreg Heap Thrall;5000288;DLC
+Basic;Dreg Heap Thrall;5000290;DLC
+Basic;Dreg Heap Thrall;5000291;DLC
+Basic;Harald Legion Knight;5000230;DLC
+Basic;Harald Legion Knight;5000231;DLC
+Basic;Harald Legion Knight;5000232;DLC
+Basic;Harald Legion Knight;5000233;DLC
+Basic;Harald Legion Knight;5000236;DLC
+Basic;Harald Legion Knight;5000237;DLC
+Basic;Murkman;5000400;DLC
+Basic;Murkman;5000401;DLC
+Basic;Murkman;5000402;DLC
+Basic;Murkman;5000403;DLC
+Basic;Murkman;5000404;DLC
+Basic;Murkman;5000405;DLC
+Basic;Murkman;5000406;DLC
+Basic;Murkman;5000407;DLC
+Basic;Murkman;5000408;DLC
+Basic;Murkman;5000409;DLC
+Basic;Murkman;5000410;DLC
+Basic;Murkman;5000420;DLC
+Basic;Murkman;5000421;DLC
+Basic;Murkman;5000422;DLC
+Basic;Murkman;5000423;DLC
+Basic;Murkman;5000424;DLC
+Basic;Murkman;5000425;DLC
+Basic;Murkman;5000426;DLC
+Basic;Murkman;5000427;DLC
+Basic;Murkman;5000440;DLC
+Basic;Murkman;5000441;DLC
+Basic;Murkman;5000442;DLC
+Basic;Murkman;5000443;DLC
+Basic;Murkman;5000444;DLC
+Basic;Murkman;5000445;DLC
+Basic;Murkman;5000446;DLC
+Basic;Murkman;5000447;DLC
+Basic;Murkman;5000448;DLC
+Basic;Murkman;5000450;DLC
+Basic;Murkman;5000451;DLC
+Basic;Murkman;5000452;DLC
+Basic;Murkman;5000453;DLC
+Basic;Murkman;5000455;DLC
+Basic;Murkman;5000456;DLC
+Basic;Murkman;5000457;DLC
+Basic;Murkman;5000458;DLC
+Basic;Murkman;5000459;DLC
+Basic;Murkman;5000460;DLC
+Basic;Murkman;5000461;DLC
+Basic;Murkman;5000462;DLC
+Basic;Murkman;5000463;DLC
+Basic;Murkman;5000464;DLC
+Basic;Murkman;5000470;DLC
+Basic;Murkman;5000471;DLC
+Basic;Murkman;5000472;DLC
+Basic;Murkman;5000473;DLC
+Basic;Murkman;5000474;DLC
+Basic;Murkman;5000475;DLC
+Basic;Murkman;5000476;DLC
+Basic;Murkman;5000477;DLC
+Basic;Murkman;5000478;DLC
+Basic;Murkman;5000479;DLC
+Basic;Murkman Summoner;5000300;DLC
+Basic;Murkman Summoner;5000301;DLC
+Basic;Murkman Summoner;5000303;DLC
+Basic;Murkman Summoner;5000310;DLC
+Basic;Murkman Summoner;5000311;DLC
+Basic;Murkman Summoner;5000315;DLC
+Basic;Murkman Summoner;5000316;DLC
+Basic;Murkman Summoner;5000317;DLC
+Basic;Murkman Summoner;5000319;DLC
+Basic;Murkman Summoner;5000320;DLC
+Basic;Murkman Summoner;5000321;DLC
+Basic;Murkman Summoner;5000322;DLC
+Basic;Murkman Summoner;5000323;DLC
+Basic;Murkman Summoner;5000324;DLC
+Basic;Murkman Summoner;5000325;DLC
+Basic;Murkman Summoner;5000326;DLC
+Basic;Murkman Summoner;5000327;DLC
+Basic;Murkman Summoner;5000328;DLC
+Basic;Murkman Summoner;5000329;DLC
+Basic;Murkman Summoner;5000330;DLC
+Basic;Murkman Summoner;5000331;DLC
+Basic;Murkman Summoner;5000332;DLC
+Basic;Murkman Summoner;5000333;DLC
+Basic;Murkman Summoner;5000335;DLC
+Basic;Murkman Summoner;5000337;DLC
+Basic;Poisonhorn Bug;5000550;DLC
+Basic;Poisonhorn Bug;5000551;DLC
+Basic;Poisonhorn Bug;5000552;DLC
+Basic;Poisonhorn Bug;5000553;DLC
+Basic;Poisonhorn Bug;5000554;DLC
+Basic;Poisonhorn Bug;5000555;DLC
+Basic;Poisonhorn Bug;5000556;DLC
+Basic;Poisonhorn Bug;5000557;DLC
+Basic;Poisonhorn Bug;5000558;DLC
+Basic;Poisonhorn Bug;5000559;DLC
+Basic;Poisonhorn Bug;5000560;DLC
+Basic;Poisonhorn Bug;5000561;DLC
+Basic;Poisonhorn Bug;5000562;DLC
+Basic;Poisonhorn Bug;5000563;DLC
+Basic;Poisonhorn Bug;5000564;DLC
+Basic;Poisonhorn Bug;5000565;DLC
+Basic;Poisonhorn Bug;5000566;DLC
+Basic;Poisonhorn Bug;5000567;DLC
+Basic;Poisonhorn Bug;5000568;DLC
+Basic;Poisonhorn Bug;5000569;DLC
+Basic;Poisonhorn Bug;5000570;DLC
+Basic;Poisonhorn Bug;5000571;DLC
+Basic;Poisonhorn Bug;5000572;DLC
+Basic;Poisonhorn Bug;5000573;DLC
+Basic;Poisonhorn Bug;5000574;DLC
+Basic;Poisonhorn Bug;5000575;DLC
+Basic;Poisonhorn Bug;5000576;DLC
+Basic;Poisonhorn Bug;5000577;DLC
+Basic;Poisonhorn Bug;5000578;DLC
+Basic;Poisonhorn Bug;5000579;DLC
+Basic;Poisonhorn Bug;5000580;DLC
+Basic;Poisonhorn Bug;5000581;DLC
+Basic;Poisonhorn Bug;5000582;DLC
+Basic;Poisonhorn Bug;5000583;DLC
+Basic;Poisonhorn Bug;5000584;DLC
+Basic;Poisonhorn Bug;5000585;DLC
+Basic;Poisonhorn Bug;5000586;DLC
+Basic;Poisonhorn Bug;5000587;DLC
+Basic;Poisonhorn Bug;5000588;DLC
+Basic;Poisonhorn Bug;5000589;DLC
+Basic;Poisonhorn Bug;5000590;DLC
+# Ringed City
+Basic;Crystal Lizard;5100290;DLC
+Basic;Crystal Lizard;5100291;DLC
+Basic;Crystal Lizard;5100294;DLC
+Basic;Crystal Lizard;5100296;DLC
+Basic;Harald Legion Knight;5100260;DLC
+Basic;Harald Legion Knight;5100261;DLC
+Basic;Harald Legion Knight;5100263;DLC
+Basic;Harald Legion Knight;5100264;DLC
+Basic;Harald Legion Knight;5100265;DLC
+Basic;Harald Legion Knight;5100266;DLC
+Basic;Hobbled Cleric;5100501;DLC
+Basic;Hobbled Cleric;5100502;DLC
+Basic;Hobbled Cleric;5100504;DLC
+Basic;Hobbled Cleric;5100505;DLC
+Basic;Hobbled Cleric;5100506;DLC
+Basic;Hobbled Cleric;5100507;DLC
+Basic;Hobbled Cleric;5100510;DLC
+Basic;Hobbled Cleric;5100511;DLC
+Basic;Hobbled Cleric;5100512;DLC
+Basic;Hobbled Cleric;5100514;DLC
+Basic;Hobbled Cleric;5100515;DLC
+Basic;Hobbled Cleric;5100516;DLC
+Basic;Hobbled Cleric;5100517;DLC
+Basic;Hobbled Cleric;5100518;DLC
+Basic;Hobbled Cleric;5100519;DLC
+Basic;Hobbled Cleric;5100520;DLC
+Basic;Hobbled Cleric;5100521;DLC
+Basic;Hobbled Cleric;5100522;DLC
+Basic;Hobbled Cleric;5100530;DLC
+Basic;Judicator;5100300;DLC
+Basic;Judicator;5100310;DLC
+Basic;Judicator;5100320;DLC
+Basic;Locust Preacher;5100340;DLC
+Basic;Locust Preacher;5100341;DLC
+Basic;Locust Preacher;5100342;DLC
+Basic;Locust Preacher;5100343;DLC
+Basic;Locust Preacher;5100344;DLC
+Basic;Locust Preacher;5100345;DLC
+Basic;Locust Preacher;5100346;DLC
+Basic;Locust Preacher;5100347;DLC
+Basic;Locust Preacher;5100348;DLC
+Basic;Locust Preacher;5100349;DLC
+Basic;Locust Preacher;5100350;DLC
+Basic;Locust Preacher;5100351;DLC
+Basic;Locust Preacher;5100352;DLC
+Basic;Locust Preacher;5100353;DLC
+Basic;Locust Preacher;5100354;DLC
+Basic;Locust Preacher;5100355;DLC
+Basic;Locust Preacher;5100356;DLC
+Basic;Locust Preacher;5100357;DLC
+Basic;Locust Preacher;5100358;DLC
+Basic;Locust Preacher;5100359;DLC
+Basic;Mimic Chest;5100298;DLC
+Basic;Ringed City Cleric;5100400;DLC
+Basic;Ringed City Cleric;5100401;DLC
+Basic;Ringed City Cleric;5100402;DLC
+Basic;Ringed City Cleric;5100403;DLC
+Basic;Ringed City Cleric;5100404;DLC
+Basic;Ringed City Cleric;5100405;DLC
+Basic;Ringed City Cleric;5100406;DLC
+Basic;Ringed City Cleric;5100407;DLC
+Basic;Ringed City Cleric;5100408;DLC
+Basic;Ringed City Cleric;5100409;DLC
+Basic;Ringed City Cleric;5100410;DLC
+Basic;Ringed City Cleric;5100411;DLC
+Basic;Ringed City Cleric;5100414;DLC
+Basic;Ringed City Cleric;5100415;DLC
+Basic;Ringed City Cleric;5100416;DLC
+Basic;Ringed City Cleric;5100422;DLC
+Basic;Ringed City Cleric;5100423;DLC
+Basic;Ringed City Cleric;5100425;DLC
+Basic;Ringed City Cleric;5100426;DLC
+Basic;Ringed City Cleric;5100428;DLC
+Basic;Ringed City Cleric;5100432;DLC
+Basic;Ringed City Cleric;5100433;DLC
+Basic;Ringed City Cleric;5100434;DLC
+Basic;Ringed City Cleric;5100435;DLC
+Basic;Ringed City Cleric;5100436;DLC
+Basic;Ringed City Cleric;5100437;DLC
+Basic;Ringed City Cleric;5100438;DLC
+Basic;Ringed City Cleric;5100439;DLC
+Basic;Ringed City Cleric;5100440;DLC
+Basic;Ringed City Cleric;5100441;DLC
+Basic;Ringed City Cleric;5100449;DLC
+Basic;Ringed City Cleric;5100460;DLC
+Basic;Ringed City Cleric;5100461;DLC
+Basic;Ringed City Cleric;5100462;DLC
+Basic;Ringed City Cleric;5100463;DLC
+Basic;Ringed City Cleric;5100464;DLC
+Basic;Ringed City Cleric;5100465;DLC
+Basic;Ringed City Cleric;5100469;DLC
+Basic;Ringed City Skeleton;5100280;DLC
+Basic;Ringed City Skeleton;5100281;DLC
+Basic;Ringed City Skeleton;5100282;DLC
+Basic;Ringed City Skeleton;5100550;DLC
+Basic;Ringed City Skeleton;5100551;DLC
+Basic;Ringed City Skeleton;5100552;DLC
+Basic;Ringed City Skeleton;5100553;DLC
+Basic;Ringed City Skeleton;5100554;DLC
+Basic;Ringed City Skeleton;5100555;DLC
+Basic;Ringed City Skeleton;5100556;DLC
+Basic;Ringed City Skeleton;5100557;DLC
+Basic;Ringed Knight;5100240;DLC
+Basic;Ringed Knight;5100241;DLC
+Basic;Ringed Knight;5100242;DLC
+Basic;Ringed Knight;5100243;DLC
+Basic;Ringed Knight;5100244;DLC
+Basic;Ringed Knight;5100245;DLC
+Basic;Ringed Knight;5100246;DLC
+Basic;Ringed Knight;5100247;DLC
+Basic;Ringed Knight;5100248;DLC
+Basic;Ringed Knight;5100249;DLC
+Basic;Ringed Knight;5100250;DLC
+Basic;Ringed Knight;5100251;DLC
+Basic;Ringed Knight;5100252;DLC
+Basic;Ringed Knight;5100253;DLC
+Basic;Small Locust Preacher;2888284;DLC
+Basic;Small Locust Preacher;2888285;DLC
+Basic;Small Locust Preacher;5100360;DLC
+Basic;Small Locust Preacher;5100361;DLC
+Basic;Small Locust Preacher;5100362;DLC
+Basic;Small Locust Preacher;5100363;DLC
+Basic;Small Locust Preacher;5100364;DLC
+Basic;Small Locust Preacher;5100365;DLC
+Basic;Small Locust Preacher;5100366;DLC
+Basic;Small Locust Preacher;5100367;DLC
+Basic;Small Locust Preacher;5100368;DLC
+Basic;Small Locust Preacher;5100369;DLC
+Basic;Small Locust Preacher;5100370;DLC
+Basic;Small Locust Preacher;5100371;DLC
+Basic;Small Locust Preacher;5100372;DLC
+Basic;Small Locust Preacher;5100373;DLC
+Basic;Small Locust Preacher;5100374;DLC
+Basic;Small Locust Preacher;5100375;DLC
+Basic;Small Locust Preacher;5100376;DLC
+Basic;Small Locust Preacher;5100380;DLC
+Basic;Small Locust Preacher;5100383;DLC
+Basic;Small Locust Preacher;5100384;DLC
+Basic;Small Locust Preacher;5100385;DLC
+Basic;Small Locust Preacher;5100386;DLC
+Basic;Small Locust Preacher;5100387;DLC
+Basic;Small Locust Preacher;5100388;DLC
+Basic;Small Locust Preacher;5100390;DLC
+Basic;Small Locust Preacher;5100391;DLC
+Basic;Small Locust Preacher;5100392;DLC
+Basic;Small Locust Preacher;5100393;DLC
+Basic;Small Locust Preacher;5100394;DLC
+Basic;Small Locust Preacher;5100395;DLC
+Basic;Small Locust Preacher;5100396;DLC
+Basic;Small Locust Preacher;5100397;DLC
+Basic;Small Locust Preacher;5100398;DLC
+# Filianore's Rest
+Basic;Passive Locust Preacher;5110300;DLC
+Basic;Ringed Knight;5110240;DLC

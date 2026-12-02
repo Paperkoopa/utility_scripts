@@ -1,0 +1,1225 @@
+# Bosses
+# Hirata Estate
+Bosses;Owl (Father);1000900
+Bosses;Lady Butterfly 1;1000800
+Bosses;Lady Butterfly 2;1000810
+# Ashina Outskirts
+Bosses;Gyoubu Oniwa;1100800
+Bosses;Demon of Hatred;1100900
+# Ashina Castle
+Bosses;Great Shinobi Owl;1110850
+Bosses;Isshin Ashina;1110920
+Bosses;Genichiro Ashina;1110800
+Bosses;Genichiro, Way of Tomoe (Lightning);1110801
+Bosses;Emma;1110900
+# Ashina Reservoir
+Bosses;Genichiro Ashina (Tutorial);1120800
+Bosses;Sword Saint Isshin;1120860
+Bosses;Genichiro, Way of Tomoe (Mortal Blade);1120830
+# Ashina Depths
+Bosses;Corrupted Monk;1500800
+# Sunken Valley
+Bosses;Guardian Ape;1700800
+Bosses;Headless Ape;1700850
+# Senpou Temple
+Bosses;Folding Screen Monkey (Seeing);2000801
+Bosses;Folding Screen Monkey (Hearing);2000802
+Bosses;Folding Screen Monkey (Speaking);2000803
+Bosses;Folding Screen Monkey (Invisible);2000804
+# Fountainhead Palace
+Bosses;True Monk;2500850
+Bosses;Divine Dragon;2500800
+
+# Minibosses
+# Hirata Estate
+Minibosses;Shinobi Hunter;1000330
+Minibosses;Juzou the Drunkard;1000300
+Minibosses;Juzou the Drunkard 2;1000301
+Minibosses;Lone Shadow Masanaga the Spear-Bearer (Hirata);1000353
+# Ashina Outskirts
+Minibosses;General Naomori Kawarada;1100300
+Minibosses;General Tenzen Yamauchi;1100301
+Minibosses;Shigekichi of the Red Guard;1100480
+Minibosses;Headless;1100330
+Minibosses;Chained Ogre;1100310
+# Ashina Castle
+Minibosses;General Kuranosuke Matsomoto;1110410
+Minibosses;Blazing Bull;1110440
+Minibosses;Ashina Elite Jinsuke Saze;1110504
+Minibosses;Ashina Elite Ujinari Mizuo;1110511
+Minibosses;Lone Shadow Vilehand;1110305
+Minibosses;Lone Shadow Masanaga the Spear-Bearer (Ashina Castle);1110316
+Minibosses;Chained Ogre;1110610
+# Ashina Reservoir
+Minibosses;Leader Shigenori Yamauchi;1120250
+Minibosses;Seven Ashina Spears 2;1120521
+Minibosses;Seven Ashina Spears 1;1120530
+Minibosses;Lone Shadow Longswordsman;1120300
+# Abandoned Dungeon
+Minibosses;Shichimen Warrior;1300200
+# Ashina Depths
+Minibosses;Tokujiro the Glutton;1500490
+Minibosses;Mist Noble;1500200
+Minibosses;Headless;1500680
+Minibosses;O'Rin;1500690
+# Sunken Valley
+Minibosses;Long-arm Centipede Giraffe;1700425
+Minibosses;Shichimen Warrior;1700520
+Minibosses;Snake Eyes Shirafuji;1700200
+Minibosses;Snake Eyes Shirahagi;1700201
+Minibosses;Headless;1700500
+# Senpou Temple
+Minibosses;Long-arm Centipede Sen'un;2000279
+Minibosses;Armored Warrior;2000400
+# Fountainhead Palace
+Minibosses;Shichimen Warrior;2500580
+Minibosses;Okami Leader Shizu;2500406
+Minibosses;Sakura Bull of the Palace;2500570
+
+# Basic
+# Hirata Estate
+Basic;Shinobi Hunter;1000331
+Basic;Shinobi Hunter;1000332
+Basic;Shinobi Hunter;1000333
+Basic;Shinobi Hunter;1000334
+Basic;Hound;1000400
+Basic;Hound;1000401
+Basic;Hound;1000402
+Basic;Hound;1000403
+Basic;Hound;1000404
+Basic;Hound;1000407
+Basic;Hound;1000408
+Basic;Taro Troop;1000360
+Basic;Taro Troop;1000361
+Basic;Taro Troop;1000362
+Basic;Taro Troop;1000363
+Basic;Gamefowl;1000370
+Basic;Gamefowl;1000371
+Basic;Gamefowl;1000372
+Basic;Gamefowl;1000373
+Basic;Gamefowl;1000374
+Basic;Lone Shadow;1000350
+Basic;Lone Shadow;1000351
+Basic;Lone Shadow;1000352
+Basic;Lone Shadow;1000354
+Basic;Lone Shadow;1000355
+Basic;Bandit;1000200
+Basic;Bandit;1000201
+Basic;Bandit;1000202
+Basic;Bandit;1000203
+Basic;Bandit;1000204
+Basic;Bandit;1000205
+Basic;Bandit;1000206
+Basic;Bandit;1000207
+Basic;Bandit;1000208
+Basic;Bandit;1000209
+Basic;Bandit;1000210
+Basic;Bandit;1000211
+Basic;Bandit;1000212
+Basic;Bandit;1000213
+Basic;Bandit;1000214
+Basic;Bandit;1000215
+Basic;Bandit;1000216
+Basic;Bandit;1000217
+Basic;Bandit;1000218
+Basic;Bandit;1000219
+Basic;Bandit;1000220
+Basic;Bandit;1000221
+Basic;Bandit;1000222
+Basic;Bandit;1000223
+Basic;Bandit;1000224
+Basic;Bandit;1000225
+Basic;Bandit;1000226
+Basic;Bandit;1000227
+Basic;Bandit;1000228
+Basic;Bandit;1000229
+Basic;Bandit;1000230
+Basic;Bandit;1000232
+Basic;Bandit;1000233
+Basic;Bandit;1000234
+Basic;Bandit;1000236
+Basic;Bandit;1000237
+Basic;Bandit;1000238
+Basic;Bandit;1000239
+Basic;Bandit;1000240
+Basic;Bandit;1000241
+Basic;Bandit;1000242
+Basic;Bandit;1000243
+Basic;Bandit;1000244
+Basic;Bandit;1000245
+Basic;Bandit;1000246
+Basic;Bandit;1000247
+Basic;Bandit;1000248
+Basic;Bandit;1000249
+Basic;Bandit;1000250
+Basic;Bandit;1000251
+Basic;Bandit;1000252
+Basic;Bandit;1000253
+Basic;Bandit;1000254
+Basic;Bandit;1000255
+Basic;Bandit;1000256
+Basic;Bandit;1000257
+Basic;Bandit;1000258
+Basic;Bandit;1000259
+Basic;Bandit;1000260
+Basic;Bandit;1000261
+Basic;Bandit;1000262
+Basic;Bandit;1000263
+Basic;Bandit;1000264
+Basic;Bandit;1000265
+Basic;Bandit;1000266
+Basic;Bandit;1000267
+Basic;Bandit;1000269
+Basic;Bandit;1000270
+Basic;Bandit;1000271
+Basic;Bandit;1000272
+Basic;Bandit;1000273
+Basic;Bandit;1000274
+Basic;Bandit;1000275
+Basic;Bandit;1000276
+Basic;Bandit;1000277
+Basic;Bandit;1000278
+Basic;Bandit;1000279
+Basic;Bandit;1000281
+Basic;Bandit;1000282
+Basic;Bandit;1000283
+Basic;Bandit;1000284
+Basic;Bandit;1000285
+Basic;Bandit;1000288
+Basic;Bandit;1000289
+Basic;Bandit;1000290
+Basic;Bandit;1000291
+Basic;Bandit;1000292
+Basic;Bandit;1000293
+Basic;Bandit;1000294
+# Ashina Outskirts
+Basic;Ashina Soldier;1100200
+Basic;Ashina Soldier;1100201
+Basic;Ashina Soldier;1100202
+Basic;Ashina Soldier;1100203
+Basic;Ashina Soldier;1100204
+Basic;Ashina Soldier;1100205
+Basic;Ashina Soldier;1100206
+Basic;Ashina Soldier;1100207
+Basic;Ashina Soldier;1100208
+Basic;Ashina Soldier;1100209
+Basic;Ashina Soldier;1100211
+Basic;Ashina Soldier;1100212
+Basic;Ashina Soldier;1100214
+Basic;Ashina Soldier;1100215
+Basic;Ashina Soldier;1100216
+Basic;Ashina Soldier;1100217
+Basic;Ashina Soldier;1100218
+Basic;Ashina Soldier;1100221
+Basic;Ashina Soldier;1100225
+Basic;Ashina Soldier;1100226
+Basic;Ashina Soldier;1100227
+Basic;Ashina Soldier;1100228
+Basic;Ashina Soldier;1100229
+Basic;Ashina Soldier;1100230
+Basic;Ashina Soldier;1100233
+Basic;Ashina Soldier;1100234
+Basic;Ashina Soldier;1100235
+Basic;Ashina Soldier;1100236
+Basic;Ashina Soldier;1100238
+Basic;Ashina Soldier;1100239
+Basic;Ashina Soldier;1100243
+Basic;Ashina Soldier;1100244
+Basic;Ashina Soldier;1100245
+Basic;Ashina Soldier;1100246
+Basic;Ashina Soldier;1100247
+Basic;Ashina Soldier;1100248
+Basic;Ashina Soldier;1100249
+Basic;Ashina Soldier;1100250
+Basic;Ashina Soldier;1100251
+Basic;Ashina Soldier;1100252
+Basic;Ashina Soldier;1100254
+Basic;Gecko;1100321
+Basic;Gecko;1100322
+Basic;Gecko;1100323
+Basic;Sentry;1100341
+Basic;Sentry;1100342
+Basic;Hound;1100350
+Basic;Hound;1100351
+Basic;Hound;1100352
+Basic;Taro Troop;1100360
+Basic;Taro Troop;1100361
+Basic;Sunken Valley Clan;1100370
+Basic;Gamefowl;1100380
+Basic;Gamefowl;1100381
+Basic;Gamefowl;1100382
+Basic;Gamefowl;1100383
+Basic;Assassin (Senpou);1100450
+Basic;Assassin (Interior Ministry);1100452
+Basic;Assassin (Interior Ministry);1100453
+Basic;Assassin (Interior Ministry);1100454
+Basic;Assassin (Interior Ministry);1100455
+Basic;Assassin (Interior Ministry);1100456
+Basic;Assassin (Interior Ministry);1100457
+Basic;Assassin (Interior Ministry);1100458
+Basic;Red Guard;1100405
+Basic;Red Guard;1100406
+Basic;Red Guard;1100408
+Basic;Red Guard;1100409
+Basic;Red Guard;1100410
+Basic;Red Guard;1100411
+Basic;Red Guard;1100413
+Basic;Red Guard;1100414
+Basic;Red Guard;1100415
+Basic;Red Guard;1100416
+Basic;Red Guard;1100417
+Basic;Red Guard;1100418
+Basic;Red Guard;1100419
+Basic;Red Guard;1100420
+Basic;Red Guard;1100421
+Basic;Red Guard;1100422
+Basic;Red Guard;1100423
+Basic;Red Guard;1100424
+Basic;Red Guard;1100425
+Basic;Red Guard;1100427
+Basic;Red Guard;1100429
+Basic;Red Guard;1100430
+Basic;Red Guard;1100431
+Basic;Red Guard;1100432
+Basic;Red Guard;1100433
+Basic;Red Guard;1100434
+Basic;Red Guard;1100435
+Basic;Red Guard;1100436
+Basic;Red Guard;1100437
+Basic;Red Guard;1100438
+Basic;Chained Ogre;1100312
+# Ashina Castle
+Basic;Ashina Soldier;1110241
+Basic;Ashina Soldier;1110242
+Basic;Ashina Soldier;1110243
+Basic;Ashina Soldier;1110244
+Basic;Ashina Soldier;1110246
+Basic;Ashina Soldier;1110200
+Basic;Ashina Soldier;1110201
+Basic;Ashina Soldier;1110282
+Basic;Ashina Soldier;1110202
+Basic;Ashina Soldier;1110283
+Basic;Ashina Soldier;1110203
+Basic;Ashina Soldier;1110204
+Basic;Ashina Soldier;1110287
+Basic;Ashina Soldier;1110680
+Basic;Ashina Soldier;1110681
+Basic;Ashina Soldier;1110207
+Basic;Ashina Soldier;1110210
+Basic;Ashina Soldier;1110217
+Basic;Ashina Soldier;1110216
+Basic;Ashina Soldier;1110211
+Basic;Ashina Soldier;1110212
+Basic;Ashina Soldier;1110223
+Basic;Ashina Soldier;1110224
+Basic;Ashina Soldier;1110225
+Basic;Ashina Soldier;1110226
+Basic;Ashina Soldier;1110227
+Basic;Ashina Soldier;1110229
+Basic;Ashina Soldier;1110230
+Basic;Ashina Soldier;1110231
+Basic;Ashina Soldier;1110233
+Basic;Ashina Soldier;1110234
+Basic;Ashina Soldier;1110235
+Basic;Ashina Soldier;1110236
+Basic;Ashina Soldier;1110240
+Basic;Ashina Soldier;1110248
+Basic;Ashina Soldier;1110254
+Basic;Ashina Soldier;1110255
+Basic;Ashina Soldier;1110256
+Basic;Ashina Soldier;1110258
+Basic;Ashina Soldier;1110260
+Basic;Ashina Soldier;1110261
+Basic;Ashina Soldier;1110262
+Basic;Ashina Soldier;1110264
+Basic;Ashina Soldier;1110265
+Basic;Ashina Soldier;1110266
+Basic;Ashina Soldier;1110267
+Basic;Ashina Soldier;1110269
+Basic;Ashina Soldier;1110271
+Basic;Ashina Soldier;1110272
+Basic;Ashina Soldier;1110273
+Basic;Ashina Soldier;1110274
+Basic;Ashina Soldier;1110276
+Basic;Ashina Soldier;1110277
+Basic;Ashina Soldier;1110278
+Basic;Ashina Soldier;1110279
+Basic;Ashina Soldier;1110280
+Basic;Ashina Soldier;1110285
+Basic;Ashina Soldier;1110286
+Basic;Ashina Soldier;1110288
+Basic;Ashina Soldier;1110289
+Basic;Ashina Soldier;1110290
+Basic;Ashina Soldier;1110291
+Basic;Ashina Soldier;1110292
+Basic;Ashina Soldier;1110293
+Basic;Ashina Soldier;1110294
+Basic;Ashina Soldier;1110295
+Basic;Ashina Soldier;1110296
+Basic;Ashina Soldier;1110297
+Basic;Ashina Soldier;1110298
+Basic;Ashina Soldier;1110299
+Basic;Ashina Soldier;1110686
+Basic;Samurai General;1110411
+Basic;Samurai General;1110412
+Basic;Samurai General;1110413
+Basic;Samurai General;1110414
+Basic;Samurai General;1110415
+Basic;Shinobi Hunter;1110460
+Basic;Shinobi Hunter;1110461
+Basic;Shinobi Hunter;1110462
+Basic;Gecko;1110580
+Basic;Gecko;1110581
+Basic;Gecko;1110582
+Basic;Gecko;1110583
+Basic;Gecko;1110585
+Basic;Gecko;1110586
+Basic;Gecko;1110587
+Basic;Gecko;1110588
+Basic;Gecko;1110589
+Basic;Gecko;1110590
+Basic;Gecko;1110591
+Basic;Gecko;1110592
+Basic;Gecko;1110593
+Basic;Gecko;1110594
+Basic;Gecko;1110595
+Basic;Gecko;1110596
+Basic;Old Maid;1110630
+Basic;Old Maid;1110631
+Basic;Sentry;1110670
+Basic;Hound;1110400
+Basic;Hound;1110401
+Basic;Hound;1110402
+Basic;Hound;1110330
+Basic;Hound;1110331
+Basic;Hound;1110403
+Basic;Hound;1110406
+Basic;Hound;1110405
+Basic;Hound;1110404
+Basic;Hound;1110332
+Basic;Hound;1110333
+Basic;Hound;1110334
+Basic;Hound;1110407
+Basic;Hound;1110408
+Basic;Hound;1110409
+Basic;Hound;1110335
+Basic;Hound;1110336
+Basic;Hound;1110337
+Basic;Hound;1110338
+Basic;Hound;1110339
+Basic;Taro Troop;1110430
+Basic;Taro Troop;1110431
+Basic;Taro Troop;1110432
+Basic;Taro Troop;1110433
+Basic;Taro Troop;1110434
+Basic;Taro Troop;1110435
+Basic;Sunken Valley Clan;1110600
+Basic;Sunken Valley Clan;1110601
+Basic;Valley Monkey;1110450
+Basic;Valley Monkey;1110451
+Basic;Valley Monkey;1110452
+Basic;Valley Monkey;1110453
+Basic;Valley Monkey;1110456
+Basic;Valley Monkey;1110457
+Basic;Valley Monkey;1110458
+Basic;Valley Monkey;1110459
+Basic;Valley Monkey;1110469
+Basic;Valley Monkey;1110470
+Basic;Valley Monkey;1110464
+Basic;Valley Monkey;1110465
+Basic;Valley Monkey;1110466
+Basic;Valley Monkey;1110467
+Basic;Assassin (Senpou);1110640
+Basic;Assassin (Senpou);1110645
+Basic;Assassin (Senpou);1110646
+Basic;Assassin (Senpou);1110647
+Basic;Assassin (Interior Ministry);1110642
+Basic;Assassin (Interior Ministry);1110643
+Basic;Assassin (Interior Ministry);1110644
+Basic;Assassin (Interior Ministry);1110648
+Basic;Assassin (Interior Ministry);1110649
+Basic;Assassin (Interior Ministry);1110653
+Basic;Assassin (Interior Ministry);1110654
+Basic;Fencer;1110500
+Basic;Fencer;1110501
+Basic;Fencer;1110502
+Basic;Fencer;1110503
+Basic;Fencer;1110505
+Basic;Fencer;1110507
+Basic;Fencer;1110508
+Basic;Fencer;1110509
+Basic;Fencer;1110510
+Basic;Fencer;1110513
+Basic;Fencer;1110514
+Basic;Fencer;1110515
+Basic;Fencer;1110516
+Basic;Nightjar Ninja;1110530
+Basic;Nightjar Ninja;1110532
+Basic;Nightjar Ninja;1110533
+Basic;Nightjar Ninja;1110534
+Basic;Kite Nightjar Ninja;1110536
+Basic;Nightjar Ninja;1110544
+Basic;Nightjar Ninja;1110545
+Basic;Nightjar Ninja;1110546
+Basic;Nightjar Ninja;1110547
+Basic;Nightjar Ninja;1110548
+Basic;Kite Nightjar Ninja;1110549
+Basic;Nightjar Ninja;1110560
+Basic;Nightjar Ninja;1110561
+Basic;Nightjar Ninja;1110562
+Basic;Nightjar Ninja;1110563
+Basic;Nightjar Ninja;1110564
+Basic;Nightjar Ninja;1110565
+Basic;Exploding Nightjar Ninja;1110566
+Basic;Nightjar Ninja;1110567
+Basic;Nightjar Ninja;1110569
+Basic;Nightjar Ninja;1110570
+Basic;Nightjar Ninja;1110571
+Basic;Nightjar Ninja;1110572
+Basic;Nightjar Ninja;1110573
+Basic;Nightjar Ninja;1110575
+Basic;Nightjar Ninja;1110576
+Basic;Nightjar Ninja;1110577
+Basic;Lone Shadow;1110300
+Basic;Lone Shadow;1110302
+Basic;Lone Shadow;1110303
+Basic;Lone Shadow;1110304
+Basic;Lone Shadow;1110308
+Basic;Lone Shadow;1110309
+Basic;Lone Shadow;1110310
+Basic;Lone Shadow;1110312
+Basic;Lone Shadow;1110317
+Basic;Lone Shadow;1110318
+Basic;Lone Shadow;1110319
+Basic;Lone Shadow;1110321
+Basic;Lone Shadow;1110322
+Basic;Lone Shadow;1110323
+Basic;Lone Shadow;1110324
+Basic;Lone Shadow;1110326
+Basic;Red Guard;1110355
+Basic;Red Guard;1110360
+Basic;Red Guard;1110361
+Basic;Red Guard;1110351
+Basic;Red Guard;1110353
+Basic;Red Guard;1110365
+Basic;Red Guard;1110371
+Basic;Red Guard;1110372
+Basic;Red Guard;1110373
+Basic;Red Guard;1110374
+Basic;Red Guard;1110375
+Basic;Red Guard;1110376
+Basic;Red Guard;1110377
+Basic;Red Guard;1110378
+Basic;Red Guard;1110379
+Basic;Red Guard;1110381
+# Ashina Reservoir
+Basic;Ashina Soldier;1120350
+Basic;Ashina Soldier;1120351
+Basic;Ashina Soldier;1120352
+Basic;Ashina Soldier;1120353
+Basic;Ashina Soldier;1120354
+Basic;Ashina Soldier;1120355
+Basic;Ashina Soldier;1120356
+Basic;Ashina Soldier;1120357
+Basic;Ashina Soldier;1120212
+Basic;Ashina Soldier;1120213
+Basic;Ashina Soldier;1120211
+Basic;Ashina Soldier;1120358
+Basic;Tutorial Ashina Soldier;1120204
+Basic;Tutorial Ashina Soldier;1120201
+Basic;Tutorial Ashina Soldier;1120202
+Basic;Tutorial Ashina Soldier;1120203
+Basic;Tutorial Ashina Soldier;1120205
+Basic;Tutorial Ashina Soldier;1120206
+Basic;Tutorial Ashina Soldier;1120207
+Basic;Tutorial Ashina Soldier;1120208
+Basic;Tutorial Ashina Soldier;1120209
+Basic;Tutorial Ashina Soldier;1120210
+Basic;Samurai General;1120510
+Basic;Gecko;1120550
+Basic;Gecko;1120551
+Basic;Gecko;1120552
+Basic;Sentry;1120430
+Basic;Hound;1120460
+Basic;Hound;1120461
+Basic;Taro Troop;1120450
+Basic;Taro Troop;1120451
+Basic;Assassin (Senpou);1120422
+Basic;Assassin (Senpou);1120424
+Basic;Assassin (Senpou);1120425
+Basic;Assassin (Senpou);1120426
+# Abandoned Dungeon
+Basic;Ashina Soldier;1300300
+Basic;Ashina Soldier;1300301
+Basic;Ashina Soldier;1300302
+Basic;Ashina Soldier;1300303
+Basic;Ashina Soldier;1300304
+Basic;Gecko;1300350
+Basic;Gecko;1300351
+Basic;Aggressive Cricket;1300211
+Basic;Passive Cricket;1300212
+Basic;Aggressive Cricket;1300215
+Basic;Aggressive Cricket;1300216
+Basic;Passive Cricket;1300217
+Basic;Aggressive Cricket;1300218
+Basic;Aggressive Cricket;1300219
+Basic;Aggressive Cricket;1300220
+Basic;Aggressive Cricket;1300222
+Basic;Aggressive Cricket;1300239
+Basic;Aggressive Cricket;1300223
+Basic;Aggressive Cricket;1300224
+Basic;Aggressive Cricket;1300225
+Basic;Aggressive Cricket;1300226
+Basic;Aggressive Cricket;1300228
+Basic;Aggressive Cricket;1300229
+Basic;Aggressive Cricket;1300230
+Basic;Aggressive Cricket;1300233
+Basic;Aggressive Cricket;1300234
+Basic;Aggressive Cricket;1300235
+Basic;Aggressive Cricket;1300236
+Basic;Aggressive Cricket;1300240
+Basic;Passive Cricket;1300238
+Basic;Test Subject;1300280
+Basic;Test Subject;1300281
+Basic;Test Subject;1300282
+Basic;Test Subject;1300283
+Basic;Test Subject;1300284
+Basic;Test Subject;1300285
+Basic;Test Subject;1300291
+# Ashina Depths
+Basic;Hound;1500510
+Basic;Hound;1500511
+Basic;Hound;1500512
+Basic;Hound;1500513
+Basic;Hound;1500514
+Basic;Hound;1500515
+Basic;Hound;1500516
+Basic;Hound;1500517
+Basic;Hound;1500518
+Basic;Hound;1500519
+Basic;Hound;1500520
+Basic;Hound;1500521
+Basic;Hound;1500522
+Basic;Taro Troop (Mibu);1500482
+Basic;Taro Troop (Mibu);1500480
+Basic;Taro Troop (Mibu);1500481
+Basic;Taro Troop (Mibu);1500483
+Basic;Taro Troop (Mibu);1500484
+Basic;Taro Troop (Mibu);1500485
+Basic;Sunken Valley Clan;1500620
+Basic;Sunken Valley Clan;1500621
+Basic;Sunken Valley Clan;1500622
+Basic;Sunken Valley Clan;1500623
+Basic;Sunken Valley Clan;1500624
+Basic;Sunken Valley Clan;1500626
+Basic;Sunken Valley Clan;1500627
+Basic;Sunken Valley Clan;1500628
+Basic;Snake Eyes;1500636
+Basic;Snake Eyes;1500637
+Basic;Snake Eyes;1500638
+Basic;Gamefowl;1500440
+Basic;Gamefowl;1500441
+Basic;Gamefowl;1500442
+Basic;Gamefowl;1500443
+Basic;Gamefowl;1500444
+Basic;Gamefowl;1500449
+Basic;Gamefowl;1500450
+Basic;Gamefowl;1500451
+Basic;Gamefowl;1500453
+Basic;Valley Monkey;1500640
+Basic;Valley Monkey;1500641
+Basic;Valley Monkey;1500642
+Basic;Valley Monkey;1500643
+Basic;Valley Monkey;1500644
+Basic;Valley Monkey;1500645
+Basic;Valley Monkey;1500646
+Basic;Valley Monkey;1500647
+Basic;Valley Monkey;1500648
+Basic;Fencer;1500616
+Basic;Nightjar Ninja;1500600
+Basic;Nightjar Ninja;1500601
+Basic;Nightjar Ninja;1500602
+Basic;Nightjar Ninja;1500603
+Basic;Nightjar Ninja;1500604
+Basic;Nightjar Ninja;1500605
+Basic;Nightjar Ninja;1500606
+Basic;Nightjar Ninja;1500607
+Basic;Nightjar Ninja;1500608
+Basic;Nightjar Ninja;1500609
+Basic;Nightjar Ninja;1500610
+Basic;Lone Shadow;1500495
+Basic;Mibu Villager;1500380
+Basic;Mibu Villager;1500301
+Basic;Mibu Villager;1500302
+Basic;Mibu Villager;1500381
+Basic;Mibu Villager;1500347
+Basic;Mibu Villager;1500306
+Basic;Mibu Villager;1500309
+Basic;Mibu Villager;1500311
+Basic;Grabbing Mibu Villager;1500260
+Basic;Grabbing Mibu Villager;1500261
+Basic;Grabbing Mibu Villager;1500264
+Basic;Grabbing Mibu Villager;1500265
+Basic;Grabbing Mibu Villager;1500266
+Basic;Grabbing Mibu Villager;1500267
+Basic;Grabbing Mibu Villager;1500268
+Basic;Grabbing Mibu Villager;1500271
+Basic;Grabbing Mibu Villager;1500273
+Basic;Grabbing Mibu Villager;1500274
+Basic;Grabbing Mibu Villager;1500275
+Basic;Grabbing Mibu Villager;1500276
+Basic;Grabbing Mibu Villager;1500277
+Basic;Grabbing Mibu Villager;1500278
+Basic;Grabbing Mibu Villager;1500282
+Basic;Grabbing Mibu Villager;1500290
+Basic;Mibu Villager;1500327
+Basic;Mibu Villager;1500329
+Basic;Mibu Villager;1500331
+Basic;Mibu Villager;1500332
+Basic;Mibu Villager;1500333
+Basic;Mibu Villager;1500334
+Basic;Mibu Villager;1500335
+Basic;Mibu Villager;1500336
+Basic;Mibu Villager;1500338
+Basic;Mibu Villager;1500340
+Basic;Mibu Villager;1500342
+Basic;Mibu Villager;1500344
+Basic;Mibu Villager;1500345
+Basic;Mibu Villager;1500346
+Basic;Mibu Villager;1500350
+Basic;Mibu Villager;1500354
+Basic;Mibu Villager;1500357
+Basic;Mibu Villager;1500360
+Basic;Mibu Villager;1500361
+Basic;Mibu Villager;1500366
+Basic;Mibu Villager;1500367
+Basic;Mibu Villager;1500368
+Basic;Mibu Villager;1500369
+Basic;Mibu Villager;1500372
+Basic;Mibu Villager;1500374
+Basic;Mibu Villager;1500379
+Basic;Mibu Villager;1500376
+Basic;Mibu Villager;1500377
+Basic;Mibu Villager;1500337
+Basic;Mibu Villager;1500363
+Basic;Mibu Villager;1500371
+Basic;Mibu Villager;1500375
+Basic;Mibu Villager;1500356
+Basic;Mibu Villager;1500341
+Basic;Mibu Villager;1500339
+Basic;Mibu Villager;1500328
+Basic;Mibu Villager;1500330
+Basic;Mibu Villager;1500359
+Basic;Mibu Villager;1500304
+Basic;Mibu Villager;1500300
+Basic;Mibu Villager;1500370
+Basic;Mibu Villager;1500378
+Basic;Mibu Villager;1500382
+Basic;Bandit;1500400
+Basic;Bandit;1500401
+Basic;Bandit;1500402
+Basic;Bandit;1500403
+Basic;Bandit;1500404
+Basic;Bandit;1500405
+Basic;Bandit;1500406
+Basic;Bandit;1500410
+Basic;Bandit;1500411
+Basic;Bandit;1500412
+Basic;Bandit;1500414
+Basic;Bandit;1500415
+Basic;Bandit;1500416
+Basic;Bandit;1500417
+Basic;Bandit;1500418
+Basic;Bandit;1500419
+Basic;Bandit;1500420
+Basic;Bandit;1500421
+Basic;Bandit;1500422
+Basic;Bandit;1500423
+Basic;Bandit;1500424
+Basic;Bandit;1500425
+Basic;Bandit;1500431
+Basic;Bandit;1500432
+Basic;Bandit;1500433
+Basic;Bandit;1500434
+Basic;Bandit;1500435
+Basic;Bandit;1500436
+Basic;Bandit;1500437
+Basic;Bandit;1500438
+Basic;Bandit;1500439
+# Sunken Valley
+Basic;Centipede;1700426
+Basic;Centipede;1700427
+Basic;Centipede;1700428
+Basic;Gecko;1700400
+Basic;Gecko;1700224
+Basic;Gecko;1700225
+Basic;Gecko;1700410
+Basic;Gecko;1700411
+Basic;Gecko;1700412
+Basic;Gecko;1700413
+Basic;Gecko;1700414
+Basic;Gecko;1700415
+Basic;Gecko;1700416
+Basic;Gecko;1700390
+Basic;Gecko;1700391
+Basic;Gecko;1700408
+Basic;Gecko;1700393
+Basic;Gecko;1700399
+Basic;Gecko;1700409
+Basic;Gecko;1700226
+Basic;Gecko;1700227
+Basic;Gecko;1700228
+Basic;Gecko;1700229
+Basic;Gecko;1700230
+Basic;Gecko;1700423
+Basic;Gecko;1700403
+Basic;Gecko;1700404
+Basic;Gecko;1700405
+Basic;Gecko;1700406
+Basic;Gecko;1700407
+Basic;Gecko;1700231
+Basic;Gecko;1700232
+Basic;Gecko;1700233
+Basic;Old Maid (Sunken Valley);1700460
+Basic;Rock Diver;1700430
+Basic;Rock Diver;1700431
+Basic;Rock Diver;1700432
+Basic;Rock Diver;1700433
+Basic;Sunken Valley Clan;1700480
+Basic;Sunken Valley Clan;1700250
+Basic;Sunken Valley Clan;1700204
+Basic;Sunken Valley Clan;1700252
+Basic;Sniper Sunken Valley Clan;1700211
+Basic;Sunken Valley Clan;1700212
+Basic;Sniper Sunken Valley Clan;1700205
+Basic;Sniper Sunken Valley Clan;1700206
+Basic;Sniper Sunken Valley Clan;1700213
+Basic;Sniper Sunken Valley Clan;1700214
+Basic;Sunken Valley Clan;1700202
+Basic;Sunken Valley Clan;1700203
+Basic;Sunken Valley Clan;1700251
+Basic;Sunken Valley Clan;1700470
+Basic;Sunken Valley Clan;1700215
+Basic;Sunken Valley Clan;1700216
+Basic;Sunken Valley Clan;1700217
+Basic;Sunken Valley Clan;1700218
+Basic;Sunken Valley Clan;1700209
+Basic;Sunken Valley Clan;1700210
+Basic;Sunken Valley Clan;1700471
+Basic;Sunken Valley Clan;1700219
+Basic;Sunken Valley Clan;1700208
+Basic;Sunken Valley Clan;1700220
+Basic;Sunken Valley Clan;1700221
+Basic;Sunken Valley Clan;1700222
+Basic;Sunken Valley Clan;1700223
+Basic;Valley Monkey;1700352
+Basic;Valley Monkey;1700353
+Basic;Valley Monkey;1700365
+Basic;Valley Monkey;1700366
+Basic;Valley Monkey;1700310
+Basic;Valley Monkey;1700338
+Basic;Valley Monkey;1700350
+Basic;Valley Monkey;1700311
+Basic;Valley Monkey;1700312
+Basic;Valley Monkey;1700313
+Basic;Valley Monkey;1700316
+Basic;Valley Monkey;1700305
+Basic;Valley Monkey;1700317
+Basic;Valley Monkey;1700318
+Basic;Valley Monkey;1700319
+Basic;Valley Monkey;1700320
+Basic;Valley Monkey;1700364
+Basic;Valley Monkey;1700321
+Basic;Valley Monkey;1700314
+Basic;Valley Monkey;1700359
+Basic;Valley Monkey;1700322
+Basic;Valley Monkey;1700323
+Basic;Valley Monkey;1700315
+Basic;Valley Monkey;1700324
+Basic;Valley Monkey;1700339
+Basic;Valley Monkey;1700301
+Basic;Valley Monkey;1700360
+Basic;Valley Monkey;1700354
+Basic;Valley Monkey;1700355
+Basic;Valley Monkey;1700325
+Basic;Valley Monkey;1700326
+Basic;Valley Monkey;1700327
+Basic;Valley Monkey;1700328
+Basic;Valley Monkey;1700329
+Basic;Valley Monkey;1700333
+Basic;Valley Monkey;1700334
+Basic;Valley Monkey;1700361
+Basic;Valley Monkey;1700362
+Basic;Valley Monkey;1700363
+Basic;Valley Monkey;1700340
+Basic;Valley Monkey;1700351
+Basic;Valley Monkey;1700367
+Basic;Fencer;1700660
+Basic;Fencer;1700661
+Basic;Fencer;1700662
+Basic;Fencer;1700688
+Basic;Fencer;1700689
+Basic;Nightjar Ninja;1700690
+Basic;Nightjar Ninja;1700691
+Basic;Nightjar Ninja;1700692
+Basic;Nightjar Ninja;1700693
+Basic;Nightjar Ninja;1700358
+Basic;Nightjar Ninja;1700356
+Basic;Nightjar Ninja;1700357
+Basic;Mibu Villager;1700260
+Basic;Mibu Villager;1700685
+Basic;Mibu Villager;1700686
+Basic;Mibu Villager;1700687
+Basic;Mibu Villager;1700670
+Basic;Mibu Villager;1700671
+Basic;Mibu Villager;1700672
+Basic;Mibu Villager;1700673
+Basic;Mibu Villager;1700674
+Basic;Mibu Villager;1700675
+Basic;Mibu Villager;1700676
+Basic;Mibu Villager;1700677
+Basic;Mibu Villager;1700678
+Basic;Mibu Villager;1700679
+Basic;Mibu Villager;1700680
+Basic;Mibu Villager;1700681
+Basic;Mibu Villager;1700682
+Basic;Mibu Villager;1700683
+Basic;Mibu Villager;1700684
+# Senpou Temple
+Basic;Centipede;2000261
+Basic;Centipede;2000218
+Basic;Centipede;2000263
+Basic;Centipede;2000219
+Basic;Centipede;2000264
+Basic;Centipede;2000265
+Basic;Centipede;2000220
+Basic;Centipede;2000262
+Basic;Centipede;2000221
+Basic;Centipede;2000222
+Basic;Centipede;2000223
+Basic;Centipede;2000224
+Basic;Centipede;2000225
+Basic;Centipede;2000226
+Basic;Centipede;2000227
+Basic;Spear Adept;2000650
+Basic;Spear Adept;2000466
+Basic;Spear Adept;2000467
+Basic;Spear Adept;2000468
+Basic;Spear Adept;2000651
+Basic;Gecko;2000228
+Basic;Gecko;2000229
+Basic;Gecko;2000230
+Basic;Gecko;2000231
+Basic;Gecko;2000232
+Basic;Gecko;2000202
+Basic;Gecko;2000203
+Basic;Gecko;2000233
+Basic;Gecko;2000234
+Basic;Hound;2000313
+Basic;Hound;2000314
+Basic;Hound;2000315
+Basic;Hound;2000316
+Basic;Hound;2000317
+Basic;Hound;2000318
+Basic;Hound;2000319
+Basic;Hound;2000320
+Basic;Hound;2000321
+Basic;Hound;2000322
+Basic;Hound;2000323
+Basic;Hound;2000324
+Basic;Hound;2000325
+Basic;Taro Troop;2000670
+Basic;Taro Troop;2000671
+Basic;Taro Troop;2000672
+Basic;Taro Troop;2000673
+Basic;Sunken Valley Clan;2000326
+Basic;Sunken Valley Clan;2000327
+Basic;Sunken Valley Clan;2000328
+Basic;Sunken Valley Clan;2000329
+Basic;Sunken Valley Clan;2000330
+Basic;Sunken Valley Clan;2000331
+Basic;Sunken Valley Clan;2000332
+Basic;Sunken Valley Clan;2000333
+Basic;Sunken Valley Clan;2000334
+Basic;Sunken Valley Clan;2000335
+Basic;Infested Seeker (Parasite);2000649
+Basic;Infested Seeker (Parasite);2000648
+Basic;Infested Seeker (Parasite);2000647
+Basic;Infested Seeker (Parasite);2000646
+Basic;Infested Seeker;2000601
+Basic;Infested Seeker;2000630
+Basic;Infested Seeker;2000631
+Basic;Infested Seeker;2000632
+Basic;Passive Cricket;2000280
+Basic;Passive Cricket;2000296
+Basic;Passive Cricket;2000293
+Basic;Passive Cricket;2000294
+Basic;Passive Cricket;2000295
+Basic;Passive Cricket;2000281
+Basic;Passive Cricket;2000282
+Basic;Passive Cricket;2000283
+Basic;Passive Cricket;2000284
+Basic;Passive Cricket;2000285
+Basic;Passive Cricket;2000286
+Basic;Passive Cricket;2000287
+Basic;Passive Cricket;2000288
+Basic;Passive Cricket;2000289
+Basic;Passive Cricket;2000290
+Basic;Passive Cricket;2000291
+Basic;Passive Cricket;2000292
+Basic;Passive Cricket;2000297
+Basic;Passive Cricket;2000298
+Basic;Passive Cricket;2000299
+Basic;Passive Cricket;2000213
+Basic;Passive Cricket;2000214
+Basic;Passive Cricket;2000215
+Basic;Passive Cricket;2000212
+Basic;Passive Cricket;2000216
+Basic;Passive Cricket;2000217
+Basic;Passive Cricket;2000210
+Basic;Passive Cricket;2000211
+Basic;Passive Cricket;2000634
+Basic;Passive Cricket;2000635
+Basic;Passive Cricket;2000636
+Basic;Seeker;2000450
+Basic;Seeker;2000451
+Basic;Seeker;2000336
+Basic;Seeker;2000337
+Basic;Seeker;2000338
+Basic;Seeker;2000339
+Basic;Seeker;2000340
+Basic;Seeker;2000303
+Basic;Seeker;2000453
+Basic;Seeker;2000341
+Basic;Seeker;2000301
+Basic;Seeker;2000342
+Basic;Seeker;2000343
+Basic;Seeker;2000344
+Basic;Seeker;2000302
+Basic;Seeker;2000460
+Basic;Seeker;2000345
+Basic;Seeker;2000346
+Basic;Seeker;2000347
+Basic;Seeker;2000458
+Basic;Seeker;2000348
+Basic;Seeker;2000349
+Basic;Seeker;2000350
+Basic;Seeker;2000351
+Basic;Seeker;2000352
+Basic;Seeker;2000353
+Basic;Seeker;2000354
+Basic;Seeker;2000304
+Basic;Seeker;2000305
+Basic;Seeker;2000306
+Basic;Seeker;2000355
+Basic;Seeker;2000356
+Basic;Seeker;2000357
+Basic;Seeker;2000311
+Basic;Seeker;2000307
+Basic;Seeker;2000358
+Basic;Seeker;2000359
+Basic;Seeker;2000308
+Basic;Seeker;2000309
+Basic;Seeker;2000312
+Basic;Valley Monkey;2000360
+Basic;Terror Valley Monkey;2000805
+Basic;Terror Valley Monkey;2000806
+Basic;Terror Valley Monkey;2000807
+Basic;Valley Monkey;2000510
+Basic;Valley Monkey;2000512
+Basic;Valley Monkey;2000361
+Basic;Valley Monkey;2000363
+Basic;Valley Monkey;2000364
+Basic;Valley Monkey;2000365
+Basic;Valley Monkey;2000366
+Basic;Valley Monkey;2000367
+Basic;Valley Monkey;2000368
+Basic;Valley Monkey;2000369
+Basic;Valley Monkey;2000370
+Basic;Valley Monkey;2000371
+Basic;Valley Monkey;2000372
+Basic;Valley Monkey;2000373
+Basic;Valley Monkey;2000374
+Basic;Terror Valley Monkey;2000808
+Basic;Terror Valley Monkey;2000809
+Basic;Terror Valley Monkey;2000814
+Basic;Terror Valley Monkey;2000811
+Basic;Terror Valley Monkey;2000812
+Basic;Terror Valley Monkey;2000813
+Basic;Assassin (Senpou);2000455
+Basic;Assassin (Senpou);2000375
+Basic;Assassin (Senpou);2000456
+Basic;Assassin (Senpou);2000376
+Basic;Assassin (Senpou);2000377
+Basic;Assassin (Senpou);2000465
+Basic;Assassin (Senpou);2000378
+Basic;Assassin (Senpou);2000253
+Basic;Assassin (Senpou);2000379
+Basic;Assassin (Senpou);2000241
+Basic;Fencer;2000380
+Basic;Fencer;2000381
+Basic;Fencer;2000382
+Basic;Fencer;2000383
+Basic;Fencer;2000384
+Basic;Fencer;2000385
+Basic;Fencer;2000386
+Basic;Nightjar Ninja;2000387
+Basic;Nightjar Ninja;2000388
+Basic;Nightjar Ninja;2000389
+Basic;Nightjar Ninja;2000401
+Basic;Nightjar Ninja;2000402
+Basic;Nightjar Ninja;2000403
+Basic;Nightjar Ninja;2000404
+Basic;Nightjar Ninja;2000405
+Basic;Nightjar Ninja;2000406
+Basic;Mibu Villager;2000407
+Basic;Mibu Villager;2000573
+Basic;Mibu Villager;2000575
+Basic;Mibu Villager;2000576
+Basic;Mibu Villager;2000577
+Basic;Mibu Villager;2000578
+Basic;Mibu Villager;2000408
+Basic;Mibu Villager;2000409
+Basic;Mibu Villager;2000410
+Basic;Mibu Villager;2000411
+Basic;Mibu Villager;2000412
+Basic;Mibu Villager;2000413
+Basic;Mibu Villager;2000414
+Basic;Mibu Villager;2000415
+Basic;Mibu Villager;2000416
+Basic;Mibu Villager;2000417
+Basic;Mibu Villager;2000418
+Basic;Mibu Villager;2000419
+Basic;Mibu Villager;2000420
+Basic;Mibu Villager;2000421
+Basic;Mibu Villager;2000422
+Basic;Mibu Villager;2000423
+Basic;Mibu Villager;2000424
+Basic;Bandit;2000390
+Basic;Bandit;2000425
+Basic;Bandit;2000454
+Basic;Bandit;2000391
+# Fountainhead Palace
+Basic;Gecko;2500500
+Basic;Gecko;2500501
+Basic;Gecko;2500502
+Basic;Gecko;2500503
+Basic;Gecko;2500504
+Basic;Gecko;2500505
+Basic;Gecko;2500506
+Basic;Gecko;2500507
+Basic;Gecko;2500508
+Basic;Gecko;2500509
+Basic;Palace Hound;2500353
+Basic;Palace Hound;2500354
+Basic;Palace Hound;2500356
+Basic;Palace Hound;2500357
+Basic;Palace Hound;2500358
+Basic;Palace Hound;2500359
+Basic;Palace Hound;2500360
+Basic;Palace Hound;2500361
+Basic;Palace Hound;2500362
+Basic;Palace Hound;2500363
+Basic;Palace Hound;2500364
+Basic;Palace Hound;2500365
+Basic;Palace Hound;2500366
+Basic;Palace Hound;2500367
+Basic;Palace Hound;2500368
+Basic;Palace Hound;2500369
+Basic;Palace Hound;2500370
+Basic;Palace Hound;2500371
+Basic;Palace Hound;2500372
+Basic;Palace Hound;2500373
+Basic;Palace Hound;2500374
+Basic;Palace Hound;2500375
+Basic;Palace Hound;2500379
+Basic;Palace Hound;2500380
+Basic;Palace Hound;2500384
+Basic;Palace Hound;2500385
+Basic;Palace Hound;2500386
+Basic;Palace Hound;2500387
+Basic;Blue Palace Noble;2500200
+Basic;Blue Palace Noble;2500201
+Basic;Blue Palace Noble;2500202
+Basic;Blue Palace Noble;2500203
+Basic;Blue Palace Noble;2500204
+Basic;Blue Palace Noble;2500205
+Basic;Blue Palace Noble;2500206
+Basic;Blue Palace Noble;2500207
+Basic;Blue Palace Noble;2500208
+Basic;Red Palace Noble;2500209
+Basic;Red Palace Noble;2500210
+Basic;Red Palace Noble;2500211
+Basic;Red Palace Noble;2500212
+Basic;Red Palace Noble;2500213
+Basic;Blue Palace Noble;2500214
+Basic;Blue Palace Noble;2500215
+Basic;Blue Palace Noble;2500216
+Basic;Blue Palace Noble;2500217
+Basic;Blue Palace Noble;2500218
+Basic;Blue Palace Noble;2500219
+Basic;Blue Palace Noble;2500220
+Basic;Blue Palace Noble;2500221
+Basic;Red Palace Noble;2500222
+Basic;Red Palace Noble;2500714
+Basic;Okami Warrior;2500400
+Basic;Okami Warrior;2500401
+Basic;Okami Warrior;2500402
+Basic;Okami Warrior;2500403
+Basic;Okami Warrior;2500404
+Basic;Okami Warrior;2500405
+Basic;Okami Warrior;2500407
+Basic;Okami Warrior;2500408
+Basic;Okami Warrior;2500410
+Basic;Okami Warrior;2500411
+Basic;Okami Warrior;2500412
+Basic;Okami Warrior;2500413
+Basic;Okami Warrior;2500414
+Basic;Okami Warrior;2500415
+Basic;Okami Warrior;2500416
+Basic;Okami Warrior;2500417
+Basic;Okami Warrior;2500418
+Basic;Okami Warrior;2500419
+Basic;Okami Warrior;2500421
+Basic;Okami Warrior;2500422
+Basic;Okami Warrior;2500423
+Basic;Okami Warrior;2500424
+Basic;Okami Warrior;2500425
+Basic;Okami Warrior;2500426
+Basic;Okami Warrior;2500427
+Basic;Okami Warrior;2500428
+Basic;Okami Warrior;2500429
+Basic;Okami Warrior;2500432
+Basic;Okami Warrior;2500433
+Basic;Okami Warrior;2500434
+Basic;Okami Warrior;2500435
+Basic;Okami Warrior;2500437
+Basic;Okami Warrior;2500438
+Basic;Okami Warrior;2500439
+Basic;Okami Warrior;2500440
+Basic;Okami Warrior;2500441
+Basic;Okami Warrior;2500442
+Basic;Okami Warrior;2500443
+Basic;Okami Warrior;2500444
+Basic;Okami Warrior;2500445
+Basic;Okami Warrior;2500446
+Basic;Okami Warrior;2500447
+Basic;Okami Warrior;2500449
+Basic;Okami Warrior;2500450
+Basic;Okami Warrior;2500451
+Basic;Okami Warrior;2500452
+Basic;Okami Warrior;2500453
+Basic;Old Dragon;2500811
+Basic;Old Dragon;2500813
+Basic;Old Dragon;2500814
+Basic;Old Dragon;2500815
+Basic;Old Dragon;2500816
+Basic;Old Dragon;2500817
+Basic;Old Dragon;2500818
+Basic;Old Dragon;2500819
+Basic;Old Dragon;2500820
+Basic;Old Dragon;2500821
+Basic;Old Dragon;2500822
+Basic;Old Dragon;2500823
+Basic;Old Dragon;2500824
+Basic;Old Dragon;2500825
